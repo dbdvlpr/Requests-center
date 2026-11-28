@@ -10,7 +10,7 @@
   <picture xsi:type="core:PictureRef">
     <picture>StdPicture.Setting</picture>
   </picture>
-  <content>Catalog.УчетныеЗаписиПочты</content>
+  <content>Catalog.ИОО_УчетныеЗаписиПочты</content>
   <content>Catalog.ИОО_ПровайдерыLLM</content>
   <content>Catalog.ИОО_ПрофилиLLM</content>
   <content>Catalog.ИОО_СтатусыОбращений</content>

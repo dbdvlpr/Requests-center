@@ -15,7 +15,6 @@
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
-  <defaultRoles>Role.ПолныеПрава</defaultRoles>
   <vendor>IT-марафон</vendor>
   <version>1.0.0.0</version>
   <usedMobileApplicationFunctionalities>
@@ -46,60 +45,64 @@
     <languageCode>ru</languageCode>
   </languages>
   <subsystems>Subsystem.ИнтеллектуальнаяОбработкаОбращений</subsystems>
-  <commonPictures>CommonPicture.КартинкаКонфигурации</commonPictures>
+  <commonPictures>CommonPicture.ИОО_КартинкаКонфигурации</commonPictures>
+  <commonPictures>CommonPicture.ИОО_АссистентИИ</commonPictures>
   <roles>Role.ПолныеПрава</roles>
-  <roles>Role.ОператорПоддержки</roles>
   <roles>Role.Руководитель</roles>
-  <commonModules>CommonModule.ИнтеграцияLLM</commonModules>
-  <commonModules>CommonModule.ОбработкаОбращений</commonModules>
-  <commonModules>CommonModule.РаботаСПочтой</commonModules>
-  <commonModules>CommonModule.ДемонстрационныеДанные</commonModules>
-  <commonModules>CommonModule.Обезличивание</commonModules>
-  <httpServices>HTTPService.ПриемОбращений</httpServices>
-  <scheduledJobs>ScheduledJob.ПолучениеПочты</scheduledJobs>
-  <constants>Constant.АктивныйПрофильLLM</constants>
+  <roles>Role.ОператорПоддержки</roles>
+  <commonModules>CommonModule.ИОО_ИнтеграцияLLM</commonModules>
+  <commonModules>CommonModule.ИОО_ОбработкаОбращений</commonModules>
+  <commonModules>CommonModule.ИОО_РаботаСПочтой</commonModules>
+  <commonModules>CommonModule.ДемонстрационныеДанныеВызовСервера</commonModules>
+  <commonModules>CommonModule.ИОО_Обезличивание</commonModules>
+  <commonModules>CommonModule.ИОО_ОбщегоНазначенияСервер</commonModules>
+  <httpServices>HTTPService.ИОО_ПриемОбращений</httpServices>
+  <scheduledJobs>ScheduledJob.ИОО_ПолучениеПочты</scheduledJobs>
+  <constants>Constant.ИОО_АктивныйПрофильLLM</constants>
+  <catalogs>Catalog.ВидыКонтактнойИнформации</catalogs>
+  <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
-  <catalogs>Catalog.Сотрудники</catalogs>
-  <catalogs>Catalog.Договоры</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
-  <catalogs>Catalog.ИОО_ТегиКомпетенций</catalogs>
-  <catalogs>Catalog.ИОО_КатегорииОбращений</catalogs>
-  <catalogs>Catalog.УчетныеЗаписиПочты</catalogs>
-  <catalogs>Catalog.ИОО_СпособыОтвета</catalogs>
-  <catalogs>Catalog.ИОО_СтатусыОбращений</catalogs>
-  <catalogs>Catalog.ИОО_СтатусыВерификации</catalogs>
-  <catalogs>Catalog.ИОО_УровниЭмоциональности</catalogs>
-  <catalogs>Catalog.ИОО_ПриоритетыКонтрагентов</catalogs>
-  <catalogs>Catalog.ИОО_ПровайдерыLLM</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.ИОО_УчетныеЗаписиПочты</catalogs>
   <catalogs>Catalog.ИОО_КаналыОбращений</catalogs>
-  <catalogs>Catalog.ИОО_ПрофилиLLM</catalogs>
-  <catalogs>Catalog.ИОО_ПравилаОбезличивания</catalogs>
+  <catalogs>Catalog.ИОО_КатегорииОбращений</catalogs>
   <catalogs>Catalog.ИОО_ПоляЗапросаLLM</catalogs>
   <catalogs>Catalog.ИОО_ПоляНастроекИнтеграции</catalogs>
+  <catalogs>Catalog.ИОО_ПравилаОбезличивания</catalogs>
+  <catalogs>Catalog.ИОО_ПриоритетыКонтрагентов</catalogs>
+  <catalogs>Catalog.ИОО_ПровайдерыLLM</catalogs>
+  <catalogs>Catalog.ИОО_ПрофилиLLM</catalogs>
+  <catalogs>Catalog.ИОО_СпособыОтвета</catalogs>
+  <catalogs>Catalog.ИОО_СтатусыВерификации</catalogs>
+  <catalogs>Catalog.ИОО_СтатусыОбращений</catalogs>
+  <catalogs>Catalog.ИОО_ТегиКомпетенций</catalogs>
+  <catalogs>Catalog.ИОО_УровниЭмоциональности</catalogs>
   <documents>Document.ИОО_Обращение</documents>
   <enums>Enum.ИОО_ИсточникиСообщений</enums>
-  <enums>Enum.ИОО_ТипыПараметров</enums>
-  <enums>Enum.ИОО_ТипыЗадачLLM</enums>
-  <enums>Enum.ИОО_СтатусыЧерновикаОтвета</enums>
-  <enums>Enum.ИОО_СтатусыКлассификации</enums>
-  <enums>Enum.ИОО_УчастникиДиалога</enums>
+  <enums>Enum.ИОО_КатегорииДанных</enums>
+  <enums>Enum.ИОО_НазначенияНастроекИнтеграции</enums>
+  <enums>Enum.ИОО_РежимыОбезличивания</enums>
   <enums>Enum.ИОО_СтатусыИтерацийКлассификации</enums>
   <enums>Enum.ИОО_СтатусыИтерацийЧерновиков</enums>
-  <enums>Enum.ИОО_РежимыОбезличивания</enums>
+  <enums>Enum.ИОО_СтатусыКлассификации</enums>
+  <enums>Enum.ИОО_СтатусыЧерновикаОтвета</enums>
   <enums>Enum.ИОО_ТипыДанныхПДн</enums>
-  <enums>Enum.ИОО_КатегорииДанных</enums>
-  <enums>Enum.ИОО_ФункцииПрофиля</enums>
-  <enums>Enum.ИОО_НазначенияНастроекИнтеграции</enums>
+  <enums>Enum.ИОО_ТипыЗадачLLM</enums>
   <enums>Enum.ИОО_ТипыЗначенийНастроек</enums>
+  <enums>Enum.ИОО_ТипыПараметров</enums>
+  <enums>Enum.ИОО_УчастникиДиалога</enums>
+  <enums>Enum.ИОО_ФункцииПрофиля</enums>
   <enums>Enum.ТипыКонтактнойИнформации</enums>
   <dataProcessors>DataProcessor.НачальнаяСтраница</dataProcessors>
   <dataProcessors>DataProcessor.РабочееМестоОператора</dataProcessors>
   <dataProcessors>DataProcessor.ПанельРуководителя</dataProcessors>
   <dataProcessors>DataProcessor.НастройкиПодключения</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_КонструкторНастроекИИ</dataProcessors>
+  <dataProcessors>DataProcessor.РабочееМестоОператора1</dataProcessors>
   <informationRegisters>InformationRegister.ИОО_ЖурналВызововИИ</informationRegisters>
   <informationRegisters>InformationRegister.ИсправленияКлассификации</informationRegisters>
-  <informationRegisters>InformationRegister.ИОО_СообщенияЧатаИИ</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_ПулСообщенийЧатаИИ</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_ПулЧерновиковОтветовИИ</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_СоответствиеРезультатовКлассификации</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_СоответствиеЧерновиковОтветов</informationRegisters>

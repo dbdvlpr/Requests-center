@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b57a77d0-d04b-41da-a068-c524c5817135">
+  <producedTypes>
+    <objectType typeId="038e02e0-ec8b-4f58-9dd8-497776617ac4" valueTypeId="f82220e6-efbb-4070-86e8-8490fbd46060"/>
+    <refType typeId="5a80cbfe-e8b5-489e-aa56-35592157e68d" valueTypeId="35467cf3-fc4b-402e-91ba-5a4da230ff7c"/>
+    <selectionType typeId="140e9f44-b248-4154-a0ed-f7d6cdfbc5d1" valueTypeId="acdaa197-ff7a-41bc-b22a-95ae32b5f5c7"/>
+    <listType typeId="f9fa58c7-0dfc-493c-ad39-9ebeca5d1344" valueTypeId="a7211ffc-0ee7-49e6-a34f-499a18bb756b"/>
+    <managerType typeId="27914860-2d71-4266-a459-26858d4e3d15" valueTypeId="c70ba6dd-d42a-45c7-aa75-3d152f6d059e"/>
+  </producedTypes>
+  <name>ВидыКонтактнойИнформации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды контактной информации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыКонтактнойИнформации.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Вид контактной информации</value>
+  </objectPresentation>
+  <hierarchical>true</hierarchical>
+  <limitLevelCount>true</limitLevelCount>
+  <levelCount>3</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="7fe743f8-7d68-4f5f-a2c0-75037046ce28">
+      <name>СправочникКонтрагенты</name>
+      <description>Контактная информация справочника &quot;Контрагенты&quot;</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+      <isFolder>true</isFolder>
+      <content id="a5bfd5f9-fb4b-4bf2-804b-33094a19f28c">
+        <name>EmailКонтрагенты</name>
+        <description>Email</description>
+        <code xsi:type="core:StringValue">
+          <value></value>
+        </code>
+      </content>
+      <content id="21ff9d10-6399-49d8-8836-927746a6dffb">
+        <name>ТелефонКонтрагента</name>
+        <description>Телефон</description>
+        <code xsi:type="core:StringValue">
+          <value></value>
+        </code>
+      </content>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

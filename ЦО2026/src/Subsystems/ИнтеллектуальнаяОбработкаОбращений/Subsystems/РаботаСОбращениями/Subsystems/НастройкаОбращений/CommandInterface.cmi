@@ -8,7 +8,7 @@
     </placementFragments>
     <placementFragments>
       <group>NavigationPanelSeeAlso</group>
-      <commands>Catalog.УчетныеЗаписиПочты.StandardCommand.OpenList</commands>
+      <commands>Catalog.ИОО_УчетныеЗаписиПочты.StandardCommand.OpenList</commands>
       <commands>Catalog.ИОО_ТегиКомпетенций.StandardCommand.OpenList</commands>
     </placementFragments>
   </commandsPlacement>
@@ -28,7 +28,7 @@
     </orderFragments>
     <orderFragments>
       <group>NavigationPanelSeeAlso</group>
-      <commands>Catalog.УчетныеЗаписиПочты.StandardCommand.OpenList</commands>
+      <commands>Catalog.ИОО_УчетныеЗаписиПочты.StandardCommand.OpenList</commands>
       <commands>Catalog.ИОО_ТегиКомпетенций.StandardCommand.OpenList</commands>
     </orderFragments>
   </commandsOrder>

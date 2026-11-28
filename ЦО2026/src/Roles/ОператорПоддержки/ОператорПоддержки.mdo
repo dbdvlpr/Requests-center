@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="47029e28-e6f6-5d43-aa23-a96ead1299ed">
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a3b1e46a-ca05-411a-9906-eaac0159a8f2">
   <name>ОператорПоддержки</name>
   <synonym>
     <key>ru</key>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2151599c-f051-4e65-8fed-dbc32193cdea">
+  <producedTypes>
+    <objectType typeId="839b3946-7fcd-453b-ad9f-b6dfe3075a78" valueTypeId="657cecdb-07fb-4f13-9cb4-f313c9fb61f6"/>
+    <managerType typeId="e960e323-afdf-4d01-be4b-a8c110792e7d" valueTypeId="854b4542-a2d9-41b2-b5f4-ee61e2df3de5"/>
+  </producedTypes>
+  <name>РабочееМестоОператора1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочее место оператора1</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.РабочееМестоОператора1.Form.Форма</defaultForm>
+  <forms uuid="e92f7552-5abe-4e66-b41b-16967f5d58d2">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

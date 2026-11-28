@@ -8,7 +8,8 @@
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
   <picture xsi:type="core:PictureRef">
-    <picture>CommonPicture.КартинкаКонфигурации</picture>
+    <picture>CommonPicture.ИОО_КартинкаКонфигурации</picture>
   </picture>
+  <content>CommonModule.ИОО_Обезличивание</content>
   <subsystems>РаботаСОбращениями</subsystems>
 </mdclass:Subsystem>

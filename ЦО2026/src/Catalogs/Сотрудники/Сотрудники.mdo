@@ -106,46 +106,8 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
-  <defaultObjectForm>Catalog.Сотрудники.Form.ФормаЭлемента</defaultObjectForm>
-  <defaultListForm>Catalog.Сотрудники.Form.ФормаСписка</defaultListForm>
-  <attributes uuid="d2da0c42-7910-5132-8dd6-33f9d91978a6">
-    <name>ЭлектроннаяПочта</name>
-    <synonym>
-      <key>ru</key>
-      <value>Электронная почта</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>150</length>
-      </stringQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="93cf3306-4168-5bc4-b25c-292d96a2a624">
-    <name>Телефон</name>
-    <synonym>
-      <key>ru</key>
-      <value>Телефон</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>30</length>
-      </stringQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
   <attributes uuid="42230406-7a42-5855-aeba-d5d6122d100c">
-    <name>ЭтоИнженер</name>
+    <name>ИОО_ЭтоИнженер</name>
     <synonym>
       <key>ru</key>
       <value>Это инженер</value>
@@ -160,7 +122,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="52a47929-bd50-553e-b418-0669093ef5d7">
-    <name>Доступен</name>
+    <name>ИОО_Доступен</name>
     <synonym>
       <key>ru</key>
       <value>Доступен</value>
@@ -217,18 +179,4 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
-  <forms uuid="9ecac99f-1c6b-4502-8c76-07111ab84b6d">
-    <name>ФормаСписка</name>
-    <synonym>
-      <key>ru</key>
-      <value>Сотрудники</value>
-    </synonym>
-  </forms>
-  <forms uuid="95f8972e-92d0-4d21-b4ad-26f9b4d9d811">
-    <name>ФормаЭлемента</name>
-    <synonym>
-      <key>ru</key>
-      <value>Сотрудник</value>
-    </synonym>
-  </forms>
 </mdclass:Catalog>

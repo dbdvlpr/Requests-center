@@ -3,4 +3,11 @@
 	<setForNewObjects>true</setForNewObjects>
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
+	<object>
+		<name>Configuration.ИнтеллектуальнаяОбработкаОбращений</name>
+		<right>
+			<name>Output</name>
+			<value>false</value>
+		</right>
+	</object>
 </Rights>
