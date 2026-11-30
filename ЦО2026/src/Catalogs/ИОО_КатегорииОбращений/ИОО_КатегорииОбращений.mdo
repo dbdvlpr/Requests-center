@@ -104,6 +104,32 @@
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="1a6ba0d6-7eb0-4c52-b30f-621150ae2a6d">
+      <name>НеисправностьОборудования</name>
+      <description>Неисправность оборудования</description>
+    </items>
+    <items id="5c89b7e6-f093-4b19-abd0-db61ad0eb8e6">
+      <name>КонсультацияПоЗапчастям</name>
+      <description>Консультация по запчастям</description>
+    </items>
+    <items id="99338911-676a-4541-8714-2eba8aeac070">
+      <name>ВопросПоДоговору</name>
+      <description>Вопрос по договору</description>
+    </items>
+    <items id="46c56f03-3dfc-4917-8929-65c089c7c44d">
+      <name>Жалоба</name>
+      <description>Жалоба</description>
+    </items>
+    <items id="2a25b318-7bec-4963-ba01-b444b2a7c156">
+      <name>ЗаявкаНаВыезд</name>
+      <description>Заявка на выезд</description>
+    </items>
+    <items id="740d2bda-6f48-40e3-81df-ef956ed3c4a1">
+      <name>Прочее</name>
+      <description>Прочее</description>
+    </items>
+  </predefined>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
   <defaultObjectForm>Catalog.ИОО_КатегорииОбращений.Form.ФормаЭлемента</defaultObjectForm>

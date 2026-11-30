@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9171da49-7d37-4ccf-be03-46f58019c50f">
+  <producedTypes>
+    <objectType typeId="a1849807-a506-45ef-b90d-4ee6945a2a0f" valueTypeId="3265ad57-60bc-4f34-880b-1e1fa52419b0"/>
+    <refType typeId="b01090c3-0598-4dbc-9419-20dcb6cc2d3e" valueTypeId="7fc134a9-48ea-4233-8a04-1056fbb252b3"/>
+    <selectionType typeId="3db10642-cc18-4660-9319-778502620ee6" valueTypeId="c2ec7a3e-4b6e-41aa-a959-99a4ec3f626d"/>
+    <listType typeId="1face9fb-5655-4c65-a997-e33f91d1d7df" valueTypeId="b6fb78b0-387f-48c4-8fae-3fc84f2742cb"/>
+    <managerType typeId="78544cc5-034d-4965-a6e2-b3667ffbeee8" valueTypeId="4b738066-69ab-4c53-805c-10c8feb8516c"/>
+  </producedTypes>
+  <name>ИОО_ШаблоныОтветов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблоны ответов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="f5e45300-1302-4ba1-9c9e-bad6aca12f7a">
+    <name>Текст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст шаблона</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e8c0e4bf-ffad-40a6-9bb7-1294cb1d5a4d">
+    <name>Активен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="93a2599c-9993-44d6-96c2-8c7df6ff371b">
+    <name>Категория</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория обращения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_КатегорииОбращений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

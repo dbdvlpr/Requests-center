@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11eb4419-62e3-43aa-8edc-c65aeb0b341e">
+  <producedTypes>
+    <refType typeId="4c773fdf-2279-4b5c-a39b-23bb1eec831f" valueTypeId="bc64bbaa-d388-40d4-8330-f7b0a3220236"/>
+    <listType typeId="8459e014-0595-4730-930d-7da98964fa50" valueTypeId="601504bd-328a-4ef9-b64e-8c58a7037292"/>
+    <managerType typeId="3cfa5f19-04a6-4d3f-9a64-85ebcbd2fa36" valueTypeId="ae065f24-7838-4c28-bed2-8e58fb44252f"/>
+  </producedTypes>
+  <name>ИОО_ПричиныНеоднозначности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Причины неоднозначности</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="fba9d044-059c-4f5d-9868-54a7004ca987">
+    <name>НизкаяУверенность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Низкая уверенность модели</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="96f3c507-df0b-4b4d-ad66-4bf13761948e">
+    <name>НесколькоКатегорий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Несколько равных категорий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3c595034-e649-4269-be36-b9fabf4169ef">
+    <name>КороткийТекст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Слишком короткий текст</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2186ed74-43a8-400f-9001-5e4aa19dfa24">
+    <name>НетКатегории</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория не определена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c29c047c-fd40-4f40-9c5c-c246163783ab">
+    <name>КонфликтТегов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Противоречивые теги</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c58188db-6445-41cc-811d-78a8799ba8bf">
+    <name>ПовторныйРазбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Повторный разбор дал другой ответ</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

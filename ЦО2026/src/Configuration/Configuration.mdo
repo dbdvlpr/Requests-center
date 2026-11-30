@@ -78,6 +78,8 @@
   <catalogs>Catalog.ИОО_СтатусыОбращений</catalogs>
   <catalogs>Catalog.ИОО_ТегиКомпетенций</catalogs>
   <catalogs>Catalog.ИОО_УровниЭмоциональности</catalogs>
+  <catalogs>Catalog.ИОО_ТипыОбращений</catalogs>
+  <catalogs>Catalog.ИОО_ШаблоныОтветов</catalogs>
   <documents>Document.ИОО_Обращение</documents>
   <enums>Enum.ИОО_ИсточникиСообщений</enums>
   <enums>Enum.ИОО_КатегорииДанных</enums>
@@ -94,6 +96,7 @@
   <enums>Enum.ИОО_УчастникиДиалога</enums>
   <enums>Enum.ИОО_ФункцииПрофиля</enums>
   <enums>Enum.ТипыКонтактнойИнформации</enums>
+  <enums>Enum.ИОО_ПричиныНеоднозначности</enums>
   <dataProcessors>DataProcessor.НачальнаяСтраница</dataProcessors>
   <dataProcessors>DataProcessor.РабочееМестоОператора</dataProcessors>
   <dataProcessors>DataProcessor.ПанельРуководителя</dataProcessors>
@@ -107,4 +110,6 @@
   <informationRegisters>InformationRegister.ИОО_СоответствиеРезультатовКлассификации</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_СоответствиеЧерновиковОтветов</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_КартаТокенов</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_ВопросыОбращения</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_УточненияОбращений</informationRegisters>
 </mdclass:Configuration>

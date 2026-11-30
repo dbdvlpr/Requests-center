@@ -949,18 +949,18 @@
           </items>
           <items xsi:type="form:FormField">
             <name>ОценкаНазначения</name>
-            <id>49</id>
+            <id>209</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>Объект.УдалитьОценкаНазначения</segments>
+              <segments>Объект.ОценкаНазначения</segments>
             </dataPath>
             <extendedTooltip>
               <name>ОценкаНазначенияРасширеннаяПодсказка</name>
-              <id>51</id>
+              <id>211</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -970,11 +970,11 @@
             </extendedTooltip>
             <contextMenu>
               <name>ОценкаНазначенияКонтекстноеМеню</name>
-              <id>50</id>
+              <id>210</id>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
-            <editMode>EnterOnInput</editMode>
+            <editMode>Enter</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
             <showInFooter>true</showInFooter>
@@ -982,7 +982,6 @@
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <wrap>true</wrap>
-              <extendedEditMultipleValues>true</extendedEditMultipleValues>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
@@ -1296,18 +1295,18 @@
       </items>
       <items xsi:type="form:FormField">
         <name>ПояснениеПриоритета</name>
-        <id>43</id>
+        <id>212</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <dataPath xsi:type="form:DataPath">
-          <segments>Объект.УдалитьПояснениеПриоритета</segments>
+          <segments>Объект.ПояснениеПриоритета</segments>
         </dataPath>
         <extendedTooltip>
           <name>ПояснениеПриоритетаРасширеннаяПодсказка</name>
-          <id>45</id>
+          <id>214</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -1317,18 +1316,18 @@
         </extendedTooltip>
         <contextMenu>
           <name>ПояснениеПриоритетаКонтекстноеМеню</name>
-          <id>44</id>
+          <id>213</id>
           <autoFill>true</autoFill>
         </contextMenu>
         <type>InputField</type>
-        <editMode>EnterOnInput</editMode>
+        <editMode>Enter</editMode>
         <showInHeader>true</showInHeader>
         <headerHorizontalAlign>Left</headerHorizontalAlign>
         <showInFooter>true</showInFooter>
         <extInfo xsi:type="form:InputFieldExtInfo">
+          <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
           <wrap>true</wrap>
-          <extendedEditMultipleValues>true</extendedEditMultipleValues>
           <chooseType>true</chooseType>
           <typeDomainEnabled>true</typeDomainEnabled>
           <textEdit>true</textEdit>
@@ -1381,18 +1380,18 @@
         </items>
         <items xsi:type="form:FormField">
           <name>АдресОтвета</name>
-          <id>25</id>
+          <id>215</id>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.УдалитьАдресОтвета</segments>
+            <segments>Объект.АдресОтвета</segments>
           </dataPath>
           <extendedTooltip>
             <name>АдресОтветаРасширеннаяПодсказка</name>
-            <id>27</id>
+            <id>217</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -1402,11 +1401,11 @@
           </extendedTooltip>
           <contextMenu>
             <name>АдресОтветаКонтекстноеМеню</name>
-            <id>26</id>
+            <id>216</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
-          <editMode>EnterOnInput</editMode>
+          <editMode>Enter</editMode>
           <showInHeader>true</showInHeader>
           <headerHorizontalAlign>Left</headerHorizontalAlign>
           <showInFooter>true</showInFooter>
@@ -1414,7 +1413,6 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
@@ -1528,18 +1526,18 @@
           <id>171</id>
           <items xsi:type="form:FormField">
             <name>ПриоритетИИ</name>
-            <id>64</id>
+            <id>218</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>Объект.УдалитьПриоритетИИ</segments>
+              <segments>Объект.ПриоритетИИ</segments>
             </dataPath>
             <extendedTooltip>
               <name>ПриоритетИИРасширеннаяПодсказка</name>
-              <id>66</id>
+              <id>220</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -1549,12 +1547,11 @@
             </extendedTooltip>
             <contextMenu>
               <name>ПриоритетИИКонтекстноеМеню</name>
-              <id>65</id>
+              <id>219</id>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
+            <editMode>Enter</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
             <showInFooter>true</showInFooter>
@@ -1562,7 +1559,6 @@
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <wrap>true</wrap>
-              <extendedEditMultipleValues>true</extendedEditMultipleValues>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
@@ -1571,18 +1567,18 @@
           </items>
           <items xsi:type="form:FormField">
             <name>ИсполнительИИ</name>
-            <id>67</id>
+            <id>221</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>Объект.УдалитьИсполнительИИ</segments>
+              <segments>Объект.ИсполнительИИ</segments>
             </dataPath>
             <extendedTooltip>
               <name>ИсполнительИИРасширеннаяПодсказка</name>
-              <id>69</id>
+              <id>223</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -1592,12 +1588,11 @@
             </extendedTooltip>
             <contextMenu>
               <name>ИсполнительИИКонтекстноеМеню</name>
-              <id>68</id>
+              <id>222</id>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
+            <editMode>Enter</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
             <showInFooter>true</showInFooter>
@@ -1605,7 +1600,6 @@
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <wrap>true</wrap>
-              <extendedEditMultipleValues>true</extendedEditMultipleValues>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
@@ -1656,18 +1650,18 @@
           </items>
           <items xsi:type="form:FormField">
             <name>ВнешнийИдентификатор</name>
-            <id>28</id>
+            <id>224</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>Объект.УдалитьВнешнийИдентификатор</segments>
+              <segments>Объект.ВнешнийИдентификатор</segments>
             </dataPath>
             <extendedTooltip>
               <name>ВнешнийИдентификаторРасширеннаяПодсказка</name>
-              <id>30</id>
+              <id>226</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -1677,12 +1671,11 @@
             </extendedTooltip>
             <contextMenu>
               <name>ВнешнийИдентификаторКонтекстноеМеню</name>
-              <id>29</id>
+              <id>225</id>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
+            <editMode>Enter</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
             <showInFooter>true</showInFooter>
@@ -1690,7 +1683,6 @@
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <wrap>true</wrap>
-              <extendedEditMultipleValues>true</extendedEditMultipleValues>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
@@ -1731,18 +1723,18 @@
           <id>173</id>
           <items xsi:type="form:FormField">
             <name>СрочностьИИ</name>
-            <id>58</id>
+            <id>227</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>Объект.УдалитьСрочностьИИ</segments>
+              <segments>Объект.СрочностьИИ</segments>
             </dataPath>
             <extendedTooltip>
               <name>СрочностьИИРасширеннаяПодсказка</name>
-              <id>60</id>
+              <id>229</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -1752,12 +1744,11 @@
             </extendedTooltip>
             <contextMenu>
               <name>СрочностьИИКонтекстноеМеню</name>
-              <id>59</id>
+              <id>228</id>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
+            <editMode>Enter</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
             <showInFooter>true</showInFooter>
@@ -1765,7 +1756,6 @@
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <wrap>true</wrap>
-              <extendedEditMultipleValues>true</extendedEditMultipleValues>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
@@ -1774,18 +1764,18 @@
           </items>
           <items xsi:type="form:FormField">
             <name>КатегорияИИ</name>
-            <id>55</id>
+            <id>230</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
             <dataPath xsi:type="form:DataPath">
-              <segments>Объект.УдалитьКатегорияИИ</segments>
+              <segments>Объект.КатегорияИИ</segments>
             </dataPath>
             <extendedTooltip>
               <name>КатегорияИИРасширеннаяПодсказка</name>
-              <id>57</id>
+              <id>232</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -1795,12 +1785,11 @@
             </extendedTooltip>
             <contextMenu>
               <name>КатегорияИИКонтекстноеМеню</name>
-              <id>56</id>
+              <id>231</id>
               <autoFill>true</autoFill>
             </contextMenu>
             <type>InputField</type>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
+            <editMode>Enter</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
             <showInFooter>true</showInFooter>
@@ -1808,7 +1797,6 @@
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <wrap>true</wrap>
-              <extendedEditMultipleValues>true</extendedEditMultipleValues>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
@@ -1817,15 +1805,18 @@
           </items>
           <items xsi:type="form:FormField">
             <name>УровеньЭмоциональностиИИ</name>
-            <id>61</id>
+            <id>233</id>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>Объект.УровеньЭмоциональностиИИ</segments>
+            </dataPath>
             <extendedTooltip>
               <name>УровеньЭмоциональностиИИРасширеннаяПодсказка</name>
-              <id>63</id>
+              <id>235</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -1835,14 +1826,23 @@
             </extendedTooltip>
             <contextMenu>
               <name>УровеньЭмоциональностиИИКонтекстноеМеню</name>
-              <id>62</id>
+              <id>234</id>
               <autoFill>true</autoFill>
             </contextMenu>
-            <readOnly>true</readOnly>
-            <editMode>EnterOnInput</editMode>
+            <type>InputField</type>
+            <editMode>Enter</editMode>
             <showInHeader>true</showInHeader>
             <headerHorizontalAlign>Left</headerHorizontalAlign>
             <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+              <textEdit>true</textEdit>
+              <textSize>Normal</textSize>
+            </extInfo>
           </items>
           <items xsi:type="form:FormField">
             <name>СтатусЧерновика</name>
@@ -1992,18 +1992,18 @@
         <id>193</id>
         <items xsi:type="form:FormField">
           <name>ЧерновикОтвета</name>
-          <id>70</id>
+          <id>236</id>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.УдалитьЧерновикОтвета</segments>
+            <segments>Объект.ЧерновикОтвета</segments>
           </dataPath>
           <extendedTooltip>
             <name>ЧерновикОтветаРасширеннаяПодсказка</name>
-            <id>72</id>
+            <id>238</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -2013,19 +2013,18 @@
           </extendedTooltip>
           <contextMenu>
             <name>ЧерновикОтветаКонтекстноеМеню</name>
-            <id>71</id>
+            <id>237</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
-          <readOnly>true</readOnly>
-          <editMode>EnterOnInput</editMode>
+          <editMode>Enter</editMode>
           <showInHeader>true</showInHeader>
           <headerHorizontalAlign>Left</headerHorizontalAlign>
           <showInFooter>true</showInFooter>
           <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
@@ -2108,18 +2107,18 @@
         <id>195</id>
         <items xsi:type="form:FormField">
           <name>ПояснениеНазначения</name>
-          <id>52</id>
+          <id>239</id>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.УдалитьПояснениеНазначения</segments>
+            <segments>Объект.ПояснениеНазначения</segments>
           </dataPath>
           <extendedTooltip>
             <name>ПояснениеНазначенияРасширеннаяПодсказка</name>
-            <id>54</id>
+            <id>241</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -2129,18 +2128,18 @@
           </extendedTooltip>
           <contextMenu>
             <name>ПояснениеНазначенияКонтекстноеМеню</name>
-            <id>53</id>
+            <id>240</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
-          <editMode>EnterOnInput</editMode>
+          <editMode>Enter</editMode>
           <showInHeader>true</showInHeader>
           <headerHorizontalAlign>Left</headerHorizontalAlign>
           <showInFooter>true</showInFooter>
           <extInfo xsi:type="form:InputFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
@@ -2149,18 +2148,18 @@
         </items>
         <items xsi:type="form:FormField">
           <name>ХешТекста</name>
-          <id>103</id>
+          <id>242</id>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>
           </userVisible>
           <dataPath xsi:type="form:DataPath">
-            <segments>Объект.УдалитьХешТекста</segments>
+            <segments>Объект.ХешТекста</segments>
           </dataPath>
           <extendedTooltip>
             <name>ХешТекстаРасширеннаяПодсказка</name>
-            <id>105</id>
+            <id>244</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -2170,11 +2169,11 @@
           </extendedTooltip>
           <contextMenu>
             <name>ХешТекстаКонтекстноеМеню</name>
-            <id>104</id>
+            <id>243</id>
             <autoFill>true</autoFill>
           </contextMenu>
           <type>InputField</type>
-          <editMode>EnterOnInput</editMode>
+          <editMode>Enter</editMode>
           <showInHeader>true</showInHeader>
           <headerHorizontalAlign>Left</headerHorizontalAlign>
           <showInFooter>true</showInFooter>
@@ -2182,7 +2181,6 @@
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <wrap>true</wrap>
-            <extendedEditMultipleValues>true</extendedEditMultipleValues>
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>

@@ -47,4 +47,11 @@
       <value>Проверка соединения</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="73a0e0c7-f6bb-41eb-bdbe-ceecc5e20826">
+    <name>Диалог</name>
+    <synonym>
+      <key>ru</key>
+      <value>Диалог с ассистентом</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

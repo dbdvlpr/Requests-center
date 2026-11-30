@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="794ae482-be32-4852-b296-d3606f73a134">
+  <producedTypes>
+    <selectionType typeId="86083dc9-7631-4292-bb2c-bc4035c6ed7b" valueTypeId="b23861a5-0531-45ed-b5ce-c079dbf82557"/>
+    <listType typeId="c94b937c-7ea3-476a-bba0-9328b0a1d60b" valueTypeId="f6be2972-4ecf-4204-85c2-211d00dee206"/>
+    <managerType typeId="9fbd9523-9198-4338-ab97-56a1f578c872" valueTypeId="8b1d23d5-50e1-4f59-9a24-524181139ce7"/>
+    <recordSetType typeId="c016aaa2-2c42-4de1-a928-d830b8ca797c" valueTypeId="1e364aad-f439-4714-b02e-60b6115dd188"/>
+    <recordKeyType typeId="b75df07b-0a21-42ef-887a-8544b2ea932b" valueTypeId="9ee34584-4e69-4509-a473-2e333147d003"/>
+    <recordType typeId="ae61e73f-f139-4fa9-902d-886a173b51a1" valueTypeId="9509d4c8-3789-4f2f-801f-eabfe8e95444"/>
+    <recordManagerType typeId="d5dce94a-73fa-4791-bc2c-547cd7b708ab" valueTypeId="c46f8192-6b09-42d8-ad90-20c8bfa54619"/>
+  </producedTypes>
+  <name>ИОО_УточненияОбращений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уточнения обращений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Уточнение обращения</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Уточнения обращений</value>
+  </listPresentation>
+  <resources uuid="2f722793-ad20-412b-8498-fc15bf59585d">
+    <name>Уверенность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уверенность после уточнения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="18065c9a-b690-4ca4-99df-f490e7e294ce">
+    <name>ДатаУточнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата уточнения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="53e179eb-8d33-4aa6-b9f9-d2bebd35db11">
+    <name>ПовторныйРазбор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Повторный разбор</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4b8b7536-8aa2-46b4-88b9-271b81bccfa7">
+    <name>ТекстУточнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст уточнения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="77a94470-709d-47d3-8b0d-8d5d7146a13a">
+    <name>Обращение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обращение</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ИОО_Обращение</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="ac63d45a-af59-4b03-8a1c-d909e7653243">
+    <name>Номер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер уточнения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -80,6 +80,14 @@
         <value>ai_error</value>
       </code>
     </items>
+    <items id="fbeaac0d-797c-42c4-9c4d-1a750a8ae1b7">
+      <name>ТребуетУточнения</name>
+      <description>Требует уточнения</description>
+    </items>
+    <items id="cbcbce35-f997-465f-a622-f84bc3b320d8">
+      <name>ОжидаетОтветаКлиента</name>
+      <description>Ожидает ответа клиента</description>
+    </items>
   </predefined>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>

@@ -485,7 +485,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="8cf1e661-7b0c-50da-aaf8-40782db617f0">
-    <name>УдалитьВнешнийИдентификатор</name>
+    <name>ВнешнийИдентификатор</name>
     <synonym>
       <key>ru</key>
       <value>Удалить внешний идентификатор</value>
@@ -503,7 +503,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="0b14b442-96bb-57e3-b739-ae71efca9e32">
-    <name>УдалитьПояснениеНазначения</name>
+    <name>ПояснениеНазначения</name>
     <synonym>
       <key>ru</key>
       <value>Удалить пояснение назначения</value>
@@ -521,7 +521,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="71c2b6ad-0516-55bc-89d9-ad6942447425">
-    <name>УдалитьПояснениеПриоритета</name>
+    <name>ПояснениеПриоритета</name>
     <synonym>
       <key>ru</key>
       <value>Удалить пояснение приоритета</value>
@@ -539,7 +539,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="1c525bae-59d7-5dc8-be78-d500282831a6">
-    <name>УдалитьОценкаНазначения</name>
+    <name>ОценкаНазначения</name>
     <synonym>
       <key>ru</key>
       <value>Удалить оценка назначения</value>
@@ -559,7 +559,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="4590a25a-30ff-5db1-b1dc-c40518be8e87">
-    <name>УдалитьЧерновикОтвета</name>
+    <name>ЧерновикОтвета</name>
     <synonym>
       <key>ru</key>
       <value>Удалить черновик ответа</value>
@@ -577,7 +577,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="b11c0f8a-fe35-5a8d-a975-013aeceb5cf5">
-    <name>УдалитьИсполнительИИ</name>
+    <name>ИсполнительИИ</name>
     <synonym>
       <key>ru</key>
       <value>Удалить исполнитель ИИ</value>
@@ -592,7 +592,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="17af9ca2-9e2c-5d85-99c8-a05ad4a9cfbf">
-    <name>УдалитьСрочностьИИ</name>
+    <name>СрочностьИИ</name>
     <synonym>
       <key>ru</key>
       <value>Удалить срочность ИИ</value>
@@ -613,7 +613,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="a02247b4-ae1a-5339-9441-d155c6a59dda">
-    <name>УдалитьПриоритетИИ</name>
+    <name>ПриоритетИИ</name>
     <synonym>
       <key>ru</key>
       <value>Удалить приоритет ИИ</value>
@@ -634,7 +634,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="104cc3d4-56ee-5d64-a3b9-2042147428f6">
-    <name>УдалитьКатегорияИИ</name>
+    <name>КатегорияИИ</name>
     <synonym>
       <key>ru</key>
       <value>Удалить категория ИИ</value>
@@ -649,7 +649,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="5204fe65-cf6b-523d-8628-31cd545e4be8">
-    <name>УдалитьАдресОтвета</name>
+    <name>АдресОтвета</name>
     <synonym>
       <key>ru</key>
       <value>Удалить адрес ответа</value>
@@ -667,7 +667,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="2ecad98f-3979-5b12-a396-1e5f6c9afd62">
-    <name>УдалитьХешТекста</name>
+    <name>ХешТекста</name>
     <synonym>
       <key>ru</key>
       <value>Удалить хеш текста</value>
@@ -684,13 +684,31 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="840c522e-5677-46e1-9139-b8c5df13cab1">
-    <name>УдалитьУровеньЭмоциональностиИИ</name>
+    <name>УровеньЭмоциональностиИИ</name>
     <synonym>
       <key>ru</key>
       <value>Удалить уровень эмоциональности ИИ</value>
     </synonym>
     <type>
       <types>CatalogRef.ИОО_УровниЭмоциональности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="da68ccd5-9af4-4616-a7f9-ad76adfb44dd">
+    <name>КлючевыеСловаИИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключевые слова от модели</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

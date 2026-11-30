@@ -237,6 +237,21 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="13abdc35-9064-48cf-8857-bbd7c8ccf1e8">
+    <name>КлассифицироватьАвтоматически</name>
+    <synonym>
+      <key>ru</key>
+      <value>Классифицировать автоматически</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <tabularSections uuid="4ebe7740-8eb6-4adc-87b4-1ee10afb5008">
     <producedTypes>
       <objectType typeId="62f30e21-7cdd-4eee-a1db-cd701942e505" valueTypeId="e660e665-0c5c-4b8a-9c89-8b88ae3d96f8"/>

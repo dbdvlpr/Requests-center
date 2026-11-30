@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="47b3b025-2287-45ed-993a-3fa5cf81f2d0">
+  <producedTypes>
+    <objectType typeId="9f09b261-4357-45ed-9a5c-63564c4213af" valueTypeId="ce6e475f-cd44-4d1b-8fbf-da426dd64d3c"/>
+    <refType typeId="07331174-93cc-412c-9a3e-e9c756b1c9ca" valueTypeId="b568ddfd-19fb-4d20-b74f-260edf96ad68"/>
+    <selectionType typeId="86b975be-66ad-4d70-a8b2-54e475ec48db" valueTypeId="31512039-dce1-418b-aa96-0ccdbb8be195"/>
+    <listType typeId="13ffa12f-b066-423c-92c0-735a7e84a2d6" valueTypeId="e05f8629-bac1-46a3-bd2a-26426a46e6d8"/>
+    <managerType typeId="6132103b-b78b-4159-84cb-3d8a204cfc0e" valueTypeId="d6a4e762-ce30-485d-a975-6426895e4211"/>
+  </producedTypes>
+  <name>ИОО_ТипыОбращений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы обращений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="6b650d29-47ec-4db2-8f40-568d0a07ccc4">
+      <name>Запрос</name>
+      <description>Запрос</description>
+    </items>
+    <items id="d88e1bf6-1c9c-47e8-bfdb-a94889988825">
+      <name>Жалоба</name>
+      <description>Жалоба</description>
+    </items>
+    <items id="ccc75bc0-be4f-4eb9-bf7d-7ff2a60199a8">
+      <name>Шутка</name>
+      <description>Шутка</description>
+    </items>
+    <items id="597f74e7-431e-40db-8621-1278ecd5ad59">
+      <name>Спам</name>
+      <description>Спам</description>
+    </items>
+    <items id="560fe45a-db6a-4f94-8dea-b1004131835b">
+      <name>Тестовое</name>
+      <description>Тестовое</description>
+    </items>
+    <items id="1fe20cb9-62bf-48da-ad21-92215c332956">
+      <name>НеПоТеме</name>
+      <description>Не по теме</description>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="fb086a38-c11e-4191-a20b-18e78b93a09f">
+    <name>ТребуетОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требует ответа</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3927dbc8-5b15-4f8f-a24d-eaac4ab37ae4">
+    <name>ТребуетОператора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требует оператора</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0acf33b0-16cf-46b1-b522-412ab7d48632">
+    <name>ВесПриоритета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вес приоритета</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bafc8f10-bcf2-4f48-b1c1-426423b59a6e">
+    <name>ШаблонОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон ответа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ШаблоныОтветов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
