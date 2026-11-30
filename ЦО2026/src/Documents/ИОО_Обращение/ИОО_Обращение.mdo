@@ -716,6 +716,39 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="fa668398-15aa-4894-8bcd-2c3a8782b16d">
+    <name>СрокОбработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок обработки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="717c1db8-aad9-45d8-866f-3c96d1a023e9">
+    <name>Эскалирована</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эскалирована</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="ea20c116-df62-4c74-b8b2-33306a4cef61">
     <name>ФормаДокумента</name>
     <synonym>
@@ -744,19 +777,37 @@
       <objectType typeId="d54787a7-5735-4365-a335-206fa65c481b" valueTypeId="fc2c5775-ccb2-4131-ac28-159fd2a24498"/>
       <rowType typeId="35e87496-037c-4258-b2c5-7e613259c53d" valueTypeId="437b8a71-b387-4ff9-82e1-df2a9f98e2ba"/>
     </producedTypes>
-    <name>СообщенияЧатаИИ</name>
+    <name>ИсторияЧатаИИ</name>
     <synonym>
       <key>ru</key>
-      <value>Сообщения чата ИИ</value>
+      <value>История чата ИИ</value>
     </synonym>
-    <attributes uuid="b4ada329-3877-4520-94a4-e146ce7f5279">
-      <name>УникальныйИдентификатор</name>
+    <attributes uuid="399730fb-d1f1-4b0c-96ee-33ea77665b8f">
+      <name>Роль</name>
       <synonym>
         <key>ru</key>
-        <value>Уникальный идентификатор</value>
+        <value>Роль</value>
       </synonym>
       <type>
-        <types>UUID</types>
+        <types>String</types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="aeafe9e1-45ad-417d-ad60-b3bb65482827">
+      <name>Текст</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
@@ -764,10 +815,10 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="c4e7f83c-6dbc-4afa-8bdf-83d0d74ad2da">
-      <name>ДатаСообщения</name>
+      <name>Время</name>
       <synonym>
         <key>ru</key>
-        <value>Дата сообщения</value>
+        <value>Время</value>
       </synonym>
       <type>
         <types>Date</types>
@@ -779,45 +830,31 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
     <attributes uuid="8a4c7afd-17aa-4cfb-a896-f43665f1e5bd">
-      <name>МодельИИ</name>
+      <name>Данные</name>
       <synonym>
         <key>ru</key>
-        <value>Модель ИИ</value>
-      </synonym>
-      <type>
-        <types>String</types>
-        <stringQualifiers>
-          <length>100</length>
-        </stringQualifiers>
-      </type>
-      <minValue xsi:type="core:UndefinedValue"/>
-      <maxValue xsi:type="core:UndefinedValue"/>
-      <dataHistory>Use</dataHistory>
-      <fullTextSearch>Use</fullTextSearch>
-    </attributes>
-    <attributes uuid="71303803-9d10-4ba6-85bd-d0a0c7e50f83">
-      <name>УчастникДиалога</name>
-      <synonym>
-        <key>ru</key>
-        <value>Участник диалога</value>
-      </synonym>
-      <type>
-        <types>EnumRef.ИОО_УчастникиДиалога</types>
-      </type>
-      <minValue xsi:type="core:UndefinedValue"/>
-      <maxValue xsi:type="core:UndefinedValue"/>
-      <dataHistory>Use</dataHistory>
-      <fullTextSearch>Use</fullTextSearch>
-    </attributes>
-    <attributes uuid="aeafe9e1-45ad-417d-ad60-b3bb65482827">
-      <name>ТекстСообщения</name>
-      <synonym>
-        <key>ru</key>
-        <value>Текст сообщения</value>
+        <value>Данные</value>
       </synonym>
       <type>
         <types>String</types>
         <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9549662e-2a0f-425e-8666-96a75f6531d1">
+      <name>Команда</name>
+      <synonym>
+        <key>ru</key>
+        <value>Команда</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>30</length>
+        </stringQualifiers>
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>

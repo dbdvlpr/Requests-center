@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ce5cf957-230e-4bd3-b0d6-3d229c953bbc">
+  <producedTypes>
+    <refType typeId="3413359e-81fd-49bc-93b8-f303d69b53c0" valueTypeId="416465db-0394-42f9-befc-21b5e32b3f88"/>
+    <listType typeId="fb52731d-c584-4e73-9075-85ec5dce7018" valueTypeId="552b6fba-7e0b-4339-a99d-443f447bad90"/>
+    <managerType typeId="35828e87-ac9a-4c19-88a1-2d6211955de3" valueTypeId="fd5a51ea-4fed-44c5-898e-b7d68427df18"/>
+  </producedTypes>
+  <name>ИОО_ОбластиПлейсхолдера</name>
+  <synonym>
+    <key>ru</key>
+    <value>ИОО области плейсхолдера</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="58d26cc4-ac2c-4b74-bcbb-440943eb1739">
+    <name>Системный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Системный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f9f992fb-30f9-46c4-929d-77cc5469d7e1">
+    <name>Пользовательский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользовательский</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1108918c-5a5d-43aa-ad89-e6cf08715c2a">
+    <name>Оба</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оба</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

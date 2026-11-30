@@ -56,9 +56,12 @@
   <commonModules>CommonModule.ДемонстрационныеДанныеВызовСервера</commonModules>
   <commonModules>CommonModule.ИОО_Обезличивание</commonModules>
   <commonModules>CommonModule.ИОО_ОбщегоНазначенияСервер</commonModules>
+  <commonModules>CommonModule.ИОО_КэшСерверПовтИсп</commonModules>
   <httpServices>HTTPService.ИОО_ПриемОбращений</httpServices>
   <scheduledJobs>ScheduledJob.ИОО_ПолучениеПочты</scheduledJobs>
   <constants>Constant.ИОО_АктивныйПрофильLLM</constants>
+  <constants>Constant.ИОО_НазваниеКомпании</constants>
+  <constants>Constant.ИОО_ФорматОтветаJSON_Классификация</constants>
   <catalogs>Catalog.ВидыКонтактнойИнформации</catalogs>
   <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
@@ -80,6 +83,8 @@
   <catalogs>Catalog.ИОО_УровниЭмоциональности</catalogs>
   <catalogs>Catalog.ИОО_ТипыОбращений</catalogs>
   <catalogs>Catalog.ИОО_ШаблоныОтветов</catalogs>
+  <catalogs>Catalog.ИОО_ШаблоныЗапросовКLLM</catalogs>
+  <catalogs>Catalog.ИОО_ПримерыЗапросовКLLM</catalogs>
   <documents>Document.ИОО_Обращение</documents>
   <enums>Enum.ИОО_ИсточникиСообщений</enums>
   <enums>Enum.ИОО_КатегорииДанных</enums>
@@ -97,6 +102,7 @@
   <enums>Enum.ИОО_ФункцииПрофиля</enums>
   <enums>Enum.ТипыКонтактнойИнформации</enums>
   <enums>Enum.ИОО_ПричиныНеоднозначности</enums>
+  <enums>Enum.ИОО_ОбластиПлейсхолдера</enums>
   <dataProcessors>DataProcessor.НачальнаяСтраница</dataProcessors>
   <dataProcessors>DataProcessor.РабочееМестоОператора</dataProcessors>
   <dataProcessors>DataProcessor.ПанельРуководителя</dataProcessors>

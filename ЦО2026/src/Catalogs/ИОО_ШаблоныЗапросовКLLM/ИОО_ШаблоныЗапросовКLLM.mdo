@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e9861193-5b38-47bd-a2ee-23486acfcc40">
+  <producedTypes>
+    <objectType typeId="ac11c58e-400c-41dc-8b20-40c8e0b1aad7" valueTypeId="91e6d6d1-8968-4df1-8ec3-a3939ed8da21"/>
+    <refType typeId="0ce0dcf3-6305-40c8-8b1e-dfde283f5967" valueTypeId="4275a588-9dde-473e-91b0-edeb075ee3be"/>
+    <selectionType typeId="c1b1c327-9876-4188-aa71-360af60ca854" valueTypeId="8aa610a3-58af-4513-909a-71fbfe676db7"/>
+    <listType typeId="0cd03bf4-e650-4459-8ba6-febcbd34062e" valueTypeId="3ae228a5-4bc1-44de-baec-c7b285129490"/>
+    <managerType typeId="562e0003-0ead-4e5f-a0cb-b5d8addcfe84" valueTypeId="efc7e757-78c4-41ee-ae0c-63b359313c21"/>
+  </producedTypes>
+  <name>ИОО_ШаблоныЗапросовКLLM</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблоны запросов к LLM-модели (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ИОО_ШаблоныЗапросовКLLM.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ИОО_ШаблоныЗапросовКLLM.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Шаблоны запроса к LLM-модели</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="f2f584b8-8932-4832-836f-c9787da24362">
+    <name>ТипЗадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип задачи</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИОО_ТипыЗадачLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f6a9e99f-7603-41e2-94e3-0f81edca0224">
+    <name>Активен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1f579409-a615-43f9-9e61-aed9449bd201">
+    <name>ШаблонСистемногоЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон системного запроса</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8156f80b-559d-4ba2-9cbd-2a8e61c16285">
+    <name>ШаблонПользовательскогоЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон пользовательского запроса</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="49350d7c-c94e-4ca1-bb01-7bc368809ac0">
+    <name>КомментарийВерсии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий версии</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5554a4bf-b331-4567-b4cf-c2ec703f1654">
+    <name>Версия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2a783eda-b120-4e82-a0ce-461255f075eb">
+    <name>ДатаИзменения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата изменения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="9bf48c32-71f0-487d-b061-aef238bdaedb">
+    <producedTypes>
+      <objectType typeId="78eef1ec-904b-4ea0-9aca-aa5e9231a9b0" valueTypeId="12342f43-77c2-4b54-9d23-b62424c37ae5"/>
+      <rowType typeId="7fd09243-811d-4ff7-bfe3-08359108e135" valueTypeId="af4028e5-d942-48df-818f-c6062a38a42f"/>
+    </producedTypes>
+    <name>Заполнители</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заполнители</value>
+    </synonym>
+    <attributes uuid="7c2939dd-6884-48a0-b949-118fb0c6ef5b">
+      <name>Имя</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="72871ab1-93b6-486c-afb1-b66ed830d0b5">
+      <name>Область</name>
+      <synonym>
+        <key>ru</key>
+        <value>Область</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ИОО_ОбластиПлейсхолдера</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a5f1380e-6bc0-4af9-9054-9276e86d844f">
+      <name>Описание</name>
+      <synonym>
+        <key>ru</key>
+        <value>Описание</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>300</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

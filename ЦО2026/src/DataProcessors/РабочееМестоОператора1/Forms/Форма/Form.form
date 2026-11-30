@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form" xmlns:schema="http://g5.1c.ru/v8/dt/data-composition-system/schema">
+  <title>
+    <key>ru</key>
+    <value>Рабочее место оператора</value>
+  </title>
   <items xsi:type="form:FormGroup">
     <name>ГруппаЗаголовокТекущийОператор</name>
     <id>240</id>
@@ -378,17 +382,255 @@
         <items xsi:type="form:FormGroup">
           <name>ГруппаКнопкиУправленияПеречнемЗаявок</name>
           <id>289</id>
-          <items xsi:type="form:Button">
-            <name>ВсеОбращения</name>
-            <id>291</id>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаКнопкиУправленияПеречнемЗаявокКомпанднаяПанель</name>
+            <id>614</id>
+            <items xsi:type="form:FormGroup">
+              <name>ГруппаКнопокФильтров</name>
+              <id>616</id>
+              <items xsi:type="form:Button">
+                <name>ВсеОбращения</name>
+                <id>291</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ВсеОбращенияРасширеннаяПодсказка</name>
+                  <id>292</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <commandName>Form.Command.ВсеОбращения</commandName>
+                <buttonImportance>Normal</buttonImportance>
+                <representation>PictureAndText</representation>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <placementArea>UserCmds</placementArea>
+                <font xsi:type="core:FontRef">
+                  <font>Style.LargeTextFont</font>
+                  <height>12.0</height>
+                  <bold>true</bold>
+                </font>
+                <picture xsi:type="core:PictureRef">
+                  <picture>StdPicture.DocumentJournal</picture>
+                </picture>
+                <representationInContextMenu>Auto</representationInContextMenu>
+              </items>
+              <items xsi:type="form:Button">
+                <name>НовыеОбращения</name>
+                <id>293</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>НовыеОбращенияРасширеннаяПодсказка</name>
+                  <id>294</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <commandName>Form.Command.НовыеОбращения</commandName>
+                <buttonImportance>Normal</buttonImportance>
+                <representation>PictureAndText</representation>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <placementArea>UserCmds</placementArea>
+                <font xsi:type="core:FontRef">
+                  <font>Style.LargeTextFont</font>
+                  <height>12.0</height>
+                  <bold>true</bold>
+                </font>
+                <picture xsi:type="core:PictureRef">
+                  <picture>StdPicture.ActivateTask</picture>
+                </picture>
+                <representationInContextMenu>Auto</representationInContextMenu>
+              </items>
+              <items xsi:type="form:Button">
+                <name>МоиОбращения</name>
+                <id>295</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>МоиОбращенияРасширеннаяПодсказка</name>
+                  <id>296</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <commandName>Form.Command.МоиОбращения</commandName>
+                <buttonImportance>Normal</buttonImportance>
+                <representation>PictureAndText</representation>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <placementArea>UserCmds</placementArea>
+                <font xsi:type="core:FontRef">
+                  <font>Style.LargeTextFont</font>
+                  <height>12.0</height>
+                  <bold>true</bold>
+                </font>
+                <picture xsi:type="core:PictureRef">
+                  <picture>StdPicture.ExecuteTask</picture>
+                </picture>
+                <representationInContextMenu>Auto</representationInContextMenu>
+              </items>
+              <items xsi:type="form:Button">
+                <name>ИсторияОбращений</name>
+                <id>297</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ИсторияОбращенийРасширеннаяПодсказка</name>
+                  <id>298</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <commandName>Form.Command.ИсторияОбращений</commandName>
+                <buttonImportance>Normal</buttonImportance>
+                <representation>PictureAndText</representation>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <placementArea>UserCmds</placementArea>
+                <font xsi:type="core:FontRef">
+                  <font>Style.LargeTextFont</font>
+                  <height>12.0</height>
+                  <bold>true</bold>
+                </font>
+                <picture xsi:type="core:PictureRef">
+                  <picture>StdPicture.GanttChart</picture>
+                </picture>
+                <representationInContextMenu>Auto</representationInContextMenu>
+              </items>
+              <items xsi:type="form:Button">
+                <name>ЭскалацииПоОбращениям</name>
+                <id>299</id>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ЭскалацииПоОбращениямРасширеннаяПодсказка</name>
+                  <id>300</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <commandName>Form.Command.ЭскалацииПоОбращениям</commandName>
+                <buttonImportance>Normal</buttonImportance>
+                <representation>PictureAndText</representation>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <placementArea>UserCmds</placementArea>
+                <font xsi:type="core:FontRef">
+                  <font>Style.LargeTextFont</font>
+                  <height>12.0</height>
+                  <bold>true</bold>
+                </font>
+                <picture xsi:type="core:PictureRef">
+                  <picture>StdPicture.AppearanceExclamationMarkIcon</picture>
+                </picture>
+                <representationInContextMenu>Auto</representationInContextMenu>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>ru</key>
+                <value>Группа кнопок фильтров</value>
+              </title>
+              <horizontalStretch>false</horizontalStretch>
+              <verticalStretch>false</verticalStretch>
+              <extendedTooltip>
+                <name>ГруппаКнопокФильтровРасширеннаяПодсказка</name>
+                <id>617</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <extInfo xsi:type="form:ButtonGroupExtInfo">
+                <representation>Compact</representation>
+              </extInfo>
+            </items>
+            <items xsi:type="form:Button">
+              <name>АссистентИИ</name>
+              <id>301</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>АссистентИИРасширеннаяПодсказка</name>
+                <id>302</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <commandName>Form.Command.АссистентИИ</commandName>
+              <buttonImportance>Normal</buttonImportance>
+              <representation>PictureAndText</representation>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <placementArea>UserCmds</placementArea>
+              <font xsi:type="core:FontRef">
+                <font>Style.LargeTextFont</font>
+                <height>12.0</height>
+                <bold>true</bold>
+              </font>
+              <picture xsi:type="core:PictureRef">
+                <picture>CommonPicture.ИОО_АссистентИИ</picture>
+              </picture>
+              <representationInContextMenu>Auto</representationInContextMenu>
+            </items>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Группа кнопки управления перечнем заявок компандная панель</value>
+            </title>
+            <horizontalStretch>false</horizontalStretch>
+            <verticalStretch>false</verticalStretch>
             <extendedTooltip>
-              <name>ВсеОбращенияРасширеннаяПодсказка</name>
-              <id>292</id>
+              <name>ГруппаКнопкиУправленияПеречнемЗаявокКомпанднаяПанельРасширеннаяПодсказка</name>
+              <id>615</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -396,162 +638,10 @@
                 <horizontalAlign>Left</horizontalAlign>
               </extInfo>
             </extendedTooltip>
-            <type>UsualButton</type>
-            <commandName>Form.Command.ВсеОбращения</commandName>
-            <buttonImportance>Normal</buttonImportance>
-            <representation>PictureAndText</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <font xsi:type="core:FontRef">
-              <font>Style.LargeTextFont</font>
-              <height>12.0</height>
-              <bold>true</bold>
-            </font>
-            <picture xsi:type="core:PictureRef">
-              <picture>StdPicture.DocumentJournal</picture>
-            </picture>
-            <representationInContextMenu>Auto</representationInContextMenu>
-          </items>
-          <items xsi:type="form:Button">
-            <name>НовыеОбращения</name>
-            <id>293</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <extendedTooltip>
-              <name>НовыеОбращенияРасширеннаяПодсказка</name>
-              <id>294</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <type>UsualButton</type>
-            <commandName>Form.Command.НовыеОбращения</commandName>
-            <buttonImportance>Normal</buttonImportance>
-            <representation>PictureAndText</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <font xsi:type="core:FontRef">
-              <font>Style.LargeTextFont</font>
-              <height>12.0</height>
-              <bold>true</bold>
-            </font>
-            <picture xsi:type="core:PictureRef">
-              <picture>StdPicture.ActivateTask</picture>
-            </picture>
-            <representationInContextMenu>Auto</representationInContextMenu>
-          </items>
-          <items xsi:type="form:Button">
-            <name>МоиОбращения</name>
-            <id>295</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <extendedTooltip>
-              <name>МоиОбращенияРасширеннаяПодсказка</name>
-              <id>296</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <type>UsualButton</type>
-            <commandName>Form.Command.МоиОбращения</commandName>
-            <buttonImportance>Normal</buttonImportance>
-            <representation>PictureAndText</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <font xsi:type="core:FontRef">
-              <font>Style.LargeTextFont</font>
-              <height>12.0</height>
-              <bold>true</bold>
-            </font>
-            <picture xsi:type="core:PictureRef">
-              <picture>StdPicture.ExecuteTask</picture>
-            </picture>
-            <representationInContextMenu>Auto</representationInContextMenu>
-          </items>
-          <items xsi:type="form:Button">
-            <name>ИсторияОбращений</name>
-            <id>297</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <extendedTooltip>
-              <name>ИсторияОбращенийРасширеннаяПодсказка</name>
-              <id>298</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <type>UsualButton</type>
-            <commandName>Form.Command.ИсторияОбращений</commandName>
-            <buttonImportance>Normal</buttonImportance>
-            <representation>PictureAndText</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <font xsi:type="core:FontRef">
-              <font>Style.LargeTextFont</font>
-              <height>12.0</height>
-              <bold>true</bold>
-            </font>
-            <picture xsi:type="core:PictureRef">
-              <picture>StdPicture.GanttChart</picture>
-            </picture>
-            <representationInContextMenu>Auto</representationInContextMenu>
-          </items>
-          <items xsi:type="form:Button">
-            <name>ЭскалацииПоОбращениям</name>
-            <id>299</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <extendedTooltip>
-              <name>ЭскалацииПоОбращениямРасширеннаяПодсказка</name>
-              <id>300</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <type>UsualButton</type>
-            <commandName>Form.Command.ЭскалацииПоОбращениям</commandName>
-            <buttonImportance>Normal</buttonImportance>
-            <representation>PictureAndText</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <font xsi:type="core:FontRef">
-              <font>Style.LargeTextFont</font>
-              <height>12.0</height>
-              <bold>true</bold>
-            </font>
-            <picture xsi:type="core:PictureRef">
-              <picture>StdPicture.AppearanceExclamationMarkIcon</picture>
-            </picture>
-            <representationInContextMenu>Auto</representationInContextMenu>
+            <type>CommandBar</type>
+            <extInfo xsi:type="form:CommandBarExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
           </items>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -582,41 +672,6 @@
             <throughAlign>Auto</throughAlign>
             <currentRowUse>Auto</currentRowUse>
           </extInfo>
-        </items>
-        <items xsi:type="form:Button">
-          <name>АссистентИИ</name>
-          <id>301</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
-          <extendedTooltip>
-            <name>АссистентИИРасширеннаяПодсказка</name>
-            <id>302</id>
-            <type>Label</type>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <extInfo xsi:type="form:LabelDecorationExtInfo">
-              <horizontalAlign>Left</horizontalAlign>
-            </extInfo>
-          </extendedTooltip>
-          <type>UsualButton</type>
-          <commandName>Form.Command.АссистентИИ</commandName>
-          <buttonImportance>Normal</buttonImportance>
-          <representation>PictureAndText</representation>
-          <autoMaxWidth>true</autoMaxWidth>
-          <autoMaxHeight>true</autoMaxHeight>
-          <placementArea>UserCmds</placementArea>
-          <font xsi:type="core:FontRef">
-            <font>Style.LargeTextFont</font>
-            <height>12.0</height>
-            <bold>true</bold>
-          </font>
-          <picture xsi:type="core:PictureRef">
-            <picture>CommonPicture.ИОО_АссистентИИ</picture>
-          </picture>
-          <representationInContextMenu>Auto</representationInContextMenu>
         </items>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -1144,11 +1199,48 @@
             <autoMaxHeight>true</autoMaxHeight>
           </extInfo>
         </items>
+        <items xsi:type="form:FormField">
+          <name>СписокОбращенийСсылка</name>
+          <id>618</id>
+          <enabled>true</enabled>
+          <userVisible/>
+          <dataPath xsi:type="form:DataPath">
+            <segments>СписокОбращений.Ссылка</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>СписокОбращенийСсылкаРасширеннаяПодсказка</name>
+            <id>620</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>СписокОбращенийСсылкаКонтекстноеМеню</name>
+            <id>619</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>LabelField</type>
+          <editMode>Auto</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:LabelFieldExtInfo">
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+          </extInfo>
+        </items>
         <autoCommandBar>
           <name>СписокОбращенийКоманднаяПанель</name>
           <id>320</id>
           <horizontalAlign>Left</horizontalAlign>
         </autoCommandBar>
+        <handlers>
+          <event>OnActivateRow</event>
+          <name>СписокОбращенийПриАктивизацииСтроки</name>
+        </handlers>
         <searchStringAddition>
           <name>СписокОбращенийСтрокаПоиска</name>
           <id>323</id>
@@ -2711,21 +2803,21 @@
           <horizontalAlign>Left</horizontalAlign>
         </extInfo>
       </items>
-      <items xsi:type="form:Decoration">
-        <name>ДекорацияОчередьОбращений2</name>
-        <id>598</id>
-        <title>
-          <key>ru</key>
-          <value>Предложение</value>
-        </title>
+      <items xsi:type="form:FormField">
+        <name>ПолеЧата</name>
+        <id>611</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>ПолеЧата</segments>
+        </dataPath>
+        <titleLocation>None</titleLocation>
         <extendedTooltip>
-          <name>ДекорацияОчередьОбращений2РасширеннаяПодсказка</name>
-          <id>600</id>
+          <name>ПолеЧатаРасширеннаяПодсказка</name>
+          <id>613</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -2734,19 +2826,22 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>ДекорацияОчередьОбращений2КонтекстноеМеню</name>
-          <id>599</id>
+          <name>ПолеЧатаКонтекстноеМеню</name>
+          <id>612</id>
           <autoFill>true</autoFill>
         </contextMenu>
-        <type>Label</type>
-        <autoMaxWidth>true</autoMaxWidth>
-        <autoMaxHeight>true</autoMaxHeight>
-        <font xsi:type="core:FontRef">
-          <font>Style.LargeTextFont</font>
-          <bold>true</bold>
-        </font>
-        <extInfo xsi:type="form:LabelDecorationExtInfo">
-          <horizontalAlign>Left</horizontalAlign>
+        <type>HTMLDocumentField</type>
+        <editMode>Enter</editMode>
+        <showInHeader>true</showInHeader>
+        <headerHorizontalAlign>Left</headerHorizontalAlign>
+        <showInFooter>true</showInFooter>
+        <extInfo xsi:type="form:HtmlFieldExtInfo">
+          <width>50</width>
+          <autoMaxWidth>true</autoMaxWidth>
+          <height>10</height>
+          <autoMaxHeight>true</autoMaxHeight>
+          <horizontalStretch>true</horizontalStretch>
+          <verticalStretch>true</verticalStretch>
         </extInfo>
       </items>
       <visible>true</visible>
@@ -2825,6 +2920,10 @@
     <event>OnCreateAtServer</event>
     <name>ПриСозданииНаСервере</name>
   </handlers>
+  <handlers>
+    <event>OnOpen</event>
+    <name>ПриОткрытии</name>
+  </handlers>
   <windowOpeningMode>DontBlock</windowOpeningMode>
   <saveWindowSettings>true</saveWindowSettings>
   <autoUrl>true</autoUrl>
@@ -2832,7 +2931,6 @@
   <autoFillCheck>true</autoFillCheck>
   <allowFormCustomize>true</allowFormCustomize>
   <enabled>true</enabled>
-  <showTitle>auto</showTitle>
   <showCloseButton>true</showCloseButton>
   <attributes>
     <name>Очередь</name>
@@ -3130,53 +3228,54 @@
     <edit>
       <common>true</common>
     </edit>
+    <notDefaultUseAlwaysAttributes xsi:type="form:DataPath">
+      <segments>СписокОбращений.Ссылка</segments>
+    </notDefaultUseAlwaysAttributes>
     <extInfo xsi:type="form:DynamicListExtInfo">
       <queryText>ВЫБРАТЬ
-	ИОО_Обращение.Ссылка КАК Ссылка,
-	ИОО_Обращение.ВерсияДанных КАК ВерсияДанных,
-	ИОО_Обращение.ПометкаУдаления КАК ПометкаУдаления,
-	ИОО_Обращение.Номер КАК Номер,
-	ИОО_Обращение.Дата КАК Дата,
-	ИОО_Обращение.Проведен КАК Проведен,
-	ИОО_Обращение.НомерБыстрогоПоиска КАК НомерБыстрогоПоиска,
-	ИОО_Обращение.Текст КАК Текст,
-	ИОО_Обращение.Канал КАК Канал,
-	ИОО_Обращение.Контрагент КАК Контрагент,
-	ИОО_Обращение.Договор КАК Договор,
-	ИОО_Обращение.УровеньКонтрагента КАК УровеньКонтрагента,
-	ИОО_Обращение.Категория КАК Категория,
-	ИОО_Обращение.Приоритет КАК Приоритет,
-	ИОО_Обращение.УровеньЭмоциональности КАК УровеньЭмоциональности,
-	ИОО_Обращение.ОценкаПриоритета КАК ОценкаПриоритета,
-	ИОО_Обращение.Исполнитель КАК Исполнитель,
-	ИОО_Обращение.Тема КАК Тема,
-	ИОО_Обращение.Источник КАК Источник,
-	ИОО_Обращение.ДатаПоступления КАК ДатаПоступления,
-	ИОО_Обращение.ДатаКлассификации КАК ДатаКлассификации,
-	ИОО_Обращение.ДатаНазначения КАК ДатаНазначения,
-	ИОО_Обращение.ДатаОтвета КАК ДатаОтвета,
-	ИОО_Обращение.ДатаЗакрытия КАК ДатаЗакрытия,
-	ИОО_Обращение.Статус КАК Статус,
-	ИОО_Обращение.Комментарий КАК Комментарий,
-	ИОО_Обращение.ТекстОтвета КАК ТекстОтвета,
-	ИОО_Обращение.СпособОтвета КАК СпособОтвета,
-	ИОО_Обращение.СтатусЧерновика КАК СтатусЧерновика,
-	ИОО_Обращение.СтатусВерификации КАК СтатусВерификации,
-	ИОО_Обращение.СтатусКлассификации КАК СтатусКлассификации,
-	ИОО_Обращение.КомментарийОшибки КАК КомментарийОшибки,
-	ИОО_Обращение.Метка КАК Метка,
-	ИОО_Обращение.СообщенияЧатаИИ.(
-		Ссылка КАК Ссылка,
-		НомерСтроки КАК НомерСтроки,
-		УникальныйИдентификатор КАК УникальныйИдентификатор,
-		ДатаСообщения КАК ДатаСообщения,
-		МодельИИ КАК МодельИИ,
-		УчастникДиалога КАК УчастникДиалога,
-		ТекстСообщения КАК ТекстСообщения) КАК СообщенияЧатаИИ,
-	ИОО_Обращение.Представление КАК Представление,
-	ИОО_Обращение.МоментВремени КАК МоментВремени
+    О.Ссылка КАК Ссылка,
+    О.Номер КАК Номер,
+    О.Номер КАК НомерБыстрогоПоиска,
+    О.Контрагент КАК Контрагент,
+    О.Приоритет КАК Приоритет,
+    О.Дата КАК Дата,
+    О.Статус КАК Статус,
+    О.Исполнитель КАК Исполнитель,
+    О.Категория КАК Категория,
+    О.УровеньЭмоциональности КАК УровеньЭмоциональности,
+    О.Тема КАК Тема
 ИЗ
-	Документ.ИОО_Обращение КАК ИОО_Обращение</queryText>
+    Документ.ИОО_Обращение КАК О
+ГДЕ
+    (&amp;ФильтрТип = 1
+	
+	ИЛИ (&amp;ФильтрТип = 2
+        И О.Статус      = ЗНАЧЕНИЕ(Справочник.ИОО_СтатусыОбращений.Новое)
+        И О.Исполнитель = ЗНАЧЕНИЕ(Справочник.Сотрудники.ПустаяСсылка))
+    
+	ИЛИ (&amp;ФильтрТип = 3
+        И О.Исполнитель = &amp;ТекущийОператор
+        И О.Статус В (&amp;АктивныеСтатусы))
+        
+	ИЛИ (&amp;ФильтрТип = 4
+        И О.Исполнитель = &amp;ТекущийОператор
+        И О.Статус В (&amp;ЗавершённыеСтатусы))
+			
+    ИЛИ (&amp;ФильтрТип = 5
+        И (О.СрокОбработки &lt; &amp;ТекущаяДата
+                ИЛИ О.Приоритет >= &amp;ВысокийПриоритет
+                ИЛИ О.УровеньЭмоциональности = &amp;НегативнаяТональность
+                ИЛИ О.Эскалирована)))
+    И (&amp;ПустойПоиск
+        ИЛИ О.Номер ПОДОБНО &amp;Поиск
+        ИЛИ О.Тема ПОДОБНО &amp;Поиск
+        ИЛИ О.Текст ПОДОБНО &amp;Поиск
+        ИЛИ О.Контрагент.Наименование ПОДОБНО &amp;Поиск)		
+
+УПОРЯДОЧИТЬ ПО
+	О.СрокОбработки ВОЗР,
+    О.Приоритет УБЫВ,
+    О.Дата УБЫВ</queryText>
       <autoFillAvailableFields>true</autoFillAvailableFields>
       <customQuery>true</customQuery>
       <autoSaveUserSettings>true</autoSaveUserSettings>
@@ -3184,14 +3283,6 @@
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Ссылка</dataPath>
         <field>Ссылка</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ВерсияДанных</dataPath>
-        <field>ВерсияДанных</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ПометкаУдаления</dataPath>
-        <field>ПометкаУдаления</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Номер</dataPath>
@@ -3202,32 +3293,12 @@
         <field>Дата</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Проведен</dataPath>
-        <field>Проведен</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>НомерБыстрогоПоиска</dataPath>
         <field>НомерБыстрогоПоиска</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Текст</dataPath>
-        <field>Текст</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Канал</dataPath>
-        <field>Канал</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Контрагент</dataPath>
         <field>Контрагент</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Договор</dataPath>
-        <field>Договор</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>УровеньКонтрагента</dataPath>
-        <field>УровеньКонтрагента</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Категория</dataPath>
@@ -3242,10 +3313,6 @@
         <field>УровеньЭмоциональности</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ОценкаПриоритета</dataPath>
-        <field>ОценкаПриоритета</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Исполнитель</dataPath>
         <field>Исполнитель</field>
       </fields>
@@ -3254,102 +3321,233 @@
         <field>Тема</field>
       </fields>
       <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Источник</dataPath>
-        <field>Источник</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ДатаПоступления</dataPath>
-        <field>ДатаПоступления</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ДатаКлассификации</dataPath>
-        <field>ДатаКлассификации</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ДатаНазначения</dataPath>
-        <field>ДатаНазначения</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ДатаОтвета</dataPath>
-        <field>ДатаОтвета</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ДатаЗакрытия</dataPath>
-        <field>ДатаЗакрытия</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
         <dataPath>Статус</dataPath>
         <field>Статус</field>
       </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Комментарий</dataPath>
-        <field>Комментарий</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>ТекстОтвета</dataPath>
-        <field>ТекстОтвета</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СпособОтвета</dataPath>
-        <field>СпособОтвета</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СтатусЧерновика</dataPath>
-        <field>СтатусЧерновика</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СтатусВерификации</dataPath>
-        <field>СтатусВерификации</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СтатусКлассификации</dataPath>
-        <field>СтатусКлассификации</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>КомментарийОшибки</dataPath>
-        <field>КомментарийОшибки</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>Метка</dataPath>
-        <field>Метка</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СообщенияЧатаИИ.Ссылка</dataPath>
-        <field>СообщенияЧатаИИ.Ссылка</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СообщенияЧатаИИ.НомерСтроки</dataPath>
-        <field>СообщенияЧатаИИ.НомерСтроки</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СообщенияЧатаИИ.УникальныйИдентификатор</dataPath>
-        <field>СообщенияЧатаИИ.УникальныйИдентификатор</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СообщенияЧатаИИ.ДатаСообщения</dataPath>
-        <field>СообщенияЧатаИИ.ДатаСообщения</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СообщенияЧатаИИ.МодельИИ</dataPath>
-        <field>СообщенияЧатаИИ.МодельИИ</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СообщенияЧатаИИ.УчастникДиалога</dataPath>
-        <field>СообщенияЧатаИИ.УчастникДиалога</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>СообщенияЧатаИИ.ТекстСообщения</dataPath>
-        <field>СообщенияЧатаИИ.ТекстСообщения</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaNestedDataSet">
-        <dataPath>СообщенияЧатаИИ</dataPath>
-        <field>СообщенияЧатаИИ</field>
-      </fields>
-      <fields xsi:type="schema:DataCompositionSchemaDataSetField">
-        <dataPath>МоментВремени</dataPath>
-        <field>МоментВремени</field>
-      </fields>
+      <parameters>
+        <name>ЗавершённыеСтатусы</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Завершённые статусы</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>CatalogRef.ИОО_СтатусыОбращений</types>
+        </valueType>
+        <useRestriction>true</useRestriction>
+        <valueListAllowed>true</valueListAllowed>
+      </parameters>
+      <parameters>
+        <name>НегативнаяТональность</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Негативная тональность</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>CatalogRef.ИОО_УровниЭмоциональности</types>
+        </valueType>
+        <useRestriction>true</useRestriction>
+      </parameters>
+      <parameters>
+        <name>Поиск</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Поиск</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers>
+            <length>10</length>
+            <fixed>true</fixed>
+          </stringQualifiers>
+        </valueType>
+        <useRestriction>true</useRestriction>
+      </parameters>
+      <parameters>
+        <name>АктивныеСтатусы</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Активные статусы</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>CatalogRef.ИОО_СтатусыОбращений</types>
+        </valueType>
+        <useRestriction>true</useRestriction>
+        <valueListAllowed>true</valueListAllowed>
+      </parameters>
+      <parameters>
+        <name>ПустойПоиск</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Пустой поиск</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <useRestriction>true</useRestriction>
+      </parameters>
+      <parameters>
+        <name>ТекущийОператор</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Текущий оператор</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>CatalogRef.Сотрудники</types>
+        </valueType>
+        <useRestriction>true</useRestriction>
+      </parameters>
+      <parameters>
+        <name>ВысокийПриоритет</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Высокий приоритет</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Number</types>
+          <numberQualifiers>
+            <precision>1</precision>
+            <nonNegative>true</nonNegative>
+          </numberQualifiers>
+        </valueType>
+        <useRestriction>true</useRestriction>
+      </parameters>
+      <parameters>
+        <name>ФильтрТип</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Фильтр тип</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType>
+          <types>Number</types>
+          <numberQualifiers/>
+        </valueType>
+        <useRestriction>true</useRestriction>
+      </parameters>
+      <parameters>
+        <name>ТекущаяДата</name>
+        <title>
+          <localValue>
+            <content>
+              <key>ru</key>
+              <value>Текущая дата</value>
+            </content>
+          </localValue>
+        </title>
+        <valueType/>
+        <useRestriction>true</useRestriction>
+      </parameters>
     </extInfo>
+  </attributes>
+  <attributes>
+    <name>ПолеЧата</name>
+    <title>
+      <key>ru</key>
+      <value>Поле чата</value>
+    </title>
+    <id>177</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ПоисковыйЗапрос</name>
+    <title>
+      <key>ru</key>
+      <value>Поисковый запрос</value>
+    </title>
+    <id>178</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ТекущийФильтр</name>
+    <title>
+      <key>ru</key>
+      <value>Текущий фильтр</value>
+    </title>
+    <id>179</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ТипФильтра</name>
+    <title>
+      <key>ru</key>
+      <value>Тип фильтра</value>
+    </title>
+    <id>180</id>
+    <valueType>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
   </attributes>
   <formCommands>
     <name>Принять</name>
@@ -3541,6 +3739,11 @@
     <use>
       <common>true</common>
     </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ВсеОбращения</name>
+      </handler>
+    </action>
     <currentRowUse>Auto</currentRowUse>
     <selectedRowsUse>Auto</selectedRowsUse>
   </formCommands>
@@ -3554,6 +3757,11 @@
     <use>
       <common>true</common>
     </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>НовыеОбращения</name>
+      </handler>
+    </action>
     <currentRowUse>Auto</currentRowUse>
     <selectedRowsUse>Auto</selectedRowsUse>
   </formCommands>
@@ -3567,6 +3775,11 @@
     <use>
       <common>true</common>
     </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>МоиОбращения</name>
+      </handler>
+    </action>
     <currentRowUse>Auto</currentRowUse>
     <selectedRowsUse>Auto</selectedRowsUse>
   </formCommands>
@@ -3580,6 +3793,11 @@
     <use>
       <common>true</common>
     </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ИсторияОбращений</name>
+      </handler>
+    </action>
     <currentRowUse>Auto</currentRowUse>
     <selectedRowsUse>Auto</selectedRowsUse>
   </formCommands>
@@ -3593,6 +3811,11 @@
     <use>
       <common>true</common>
     </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ЭскалацииПоОбращениям</name>
+      </handler>
+    </action>
     <currentRowUse>Auto</currentRowUse>
     <selectedRowsUse>Auto</selectedRowsUse>
   </formCommands>
