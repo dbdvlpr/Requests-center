@@ -13,10 +13,10 @@
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>
   <enumValues uuid="9aa5dcc5-a1e4-48d1-86e4-3b501abb230b">
-    <name>Сотрудник</name>
+    <name>Оператор</name>
     <synonym>
       <key>ru</key>
-      <value>Сотрудник</value>
+      <value>Оператор</value>
     </synonym>
   </enumValues>
   <enumValues uuid="1ba4ee67-3c6d-416f-86c8-fc09dedb0327">
@@ -24,6 +24,13 @@
     <synonym>
       <key>ru</key>
       <value>Нейросеть</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fb75fa77-2abc-46a4-8a6a-3f202fc9e3dd">
+    <name>Система</name>
+    <synonym>
+      <key>ru</key>
+      <value>Система</value>
     </synonym>
   </enumValues>
 </mdclass:Enum>

@@ -2427,33 +2427,6 @@
           <name>ГруппаКарточкаОбращенияКнопкиУправленияВерхняяПолка</name>
           <id>578</id>
           <items xsi:type="form:Button">
-            <name>Классифицировать</name>
-            <id>566</id>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <extendedTooltip>
-              <name>КлассифицироватьРасширеннаяПодсказка</name>
-              <id>567</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <type>UsualButton</type>
-            <commandName>Form.Command.Классифицировать</commandName>
-            <buttonImportance>Normal</buttonImportance>
-            <representation>Auto</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <representationInContextMenu>Auto</representationInContextMenu>
-          </items>
-          <items xsi:type="form:Button">
             <name>Подтвердить</name>
             <id>568</id>
             <visible>true</visible>
@@ -2545,37 +2518,6 @@
         <items xsi:type="form:FormGroup">
           <name>ГруппаКарточкаОбращенияКнопкиУправленияСредняяПолка</name>
           <id>580</id>
-          <items xsi:type="form:Button">
-            <name>Черновик</name>
-            <id>570</id>
-            <title>
-              <key>ru</key>
-              <value>Черновик</value>
-            </title>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <extendedTooltip>
-              <name>ЧерновикРасширеннаяПодсказка</name>
-              <id>571</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <type>UsualButton</type>
-            <commandName>Form.Command.Черновик</commandName>
-            <buttonImportance>Normal</buttonImportance>
-            <representation>Auto</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <representationInContextMenu>Auto</representationInContextMenu>
-          </items>
           <items xsi:type="form:Button">
             <name>Отправить</name>
             <id>572</id>
@@ -2842,6 +2784,100 @@
           <autoMaxHeight>true</autoMaxHeight>
           <horizontalStretch>true</horizontalStretch>
           <verticalStretch>true</verticalStretch>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormGroup">
+        <name>ГруппаКнопкиУправленияЧатАссистентаИИ</name>
+        <id>621</id>
+        <items xsi:type="form:Button">
+          <name>Классифицировать</name>
+          <id>566</id>
+          <title>
+            <key>ru</key>
+            <value>Классифицикация</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>КлассифицироватьРасширеннаяПодсказка</name>
+            <id>567</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualButton</type>
+          <commandName>Form.Command.КлассифицироватьОбращение</commandName>
+          <buttonImportance>Normal</buttonImportance>
+          <representation>Auto</representation>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <placementArea>UserCmds</placementArea>
+          <representationInContextMenu>Auto</representationInContextMenu>
+        </items>
+        <items xsi:type="form:Button">
+          <name>Черновик</name>
+          <id>570</id>
+          <title>
+            <key>ru</key>
+            <value>Черновик</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ЧерновикРасширеннаяПодсказка</name>
+            <id>571</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualButton</type>
+          <commandName>Form.Command.ПолучитьЧерновикОтвета</commandName>
+          <buttonImportance>Normal</buttonImportance>
+          <representation>Auto</representation>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <placementArea>UserCmds</placementArea>
+          <representationInContextMenu>Auto</representationInContextMenu>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <title>
+          <key>ru</key>
+          <value>Группа кнопки управления чат ассистента ИИ</value>
+        </title>
+        <extendedTooltip>
+          <name>ГруппаКнопкиУправленияЧатАссистентаИИРасширеннаяПодсказка</name>
+          <id>622</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>AlwaysHorizontal</group>
+          <behavior>Auto</behavior>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
         </extInfo>
       </items>
       <visible>true</visible>
@@ -3549,6 +3585,61 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>ТекущаяСессияUUID</name>
+    <title>
+      <key>ru</key>
+      <value>Текущая сессия UUID</value>
+    </title>
+    <id>181</id>
+    <valueType>
+      <types>UUID</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ТекущиеДанныеИИ</name>
+    <title>
+      <key>ru</key>
+      <value>Текущие данные ИИ</value>
+    </title>
+    <id>182</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ТекущаяКомандаИИ</name>
+    <title>
+      <key>ru</key>
+      <value>Текущая команда ИИ</value>
+    </title>
+    <id>183</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>Принять</name>
     <title>
@@ -3622,10 +3713,10 @@
     <selectedRowsUse>Auto</selectedRowsUse>
   </formCommands>
   <formCommands>
-    <name>Классифицировать</name>
+    <name>КлассифицироватьОбращение</name>
     <title>
       <key>ru</key>
-      <value>Классифицировать</value>
+      <value>Классифицировать обращение</value>
     </title>
     <id>173</id>
     <use>
@@ -3633,7 +3724,7 @@
     </use>
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
-        <name>Классифицировать</name>
+        <name>КлассифицироватьОбращение</name>
       </handler>
     </action>
     <currentRowUse>Auto</currentRowUse>
@@ -3658,10 +3749,10 @@
     <selectedRowsUse>Auto</selectedRowsUse>
   </formCommands>
   <formCommands>
-    <name>Черновик</name>
+    <name>ПолучитьЧерновикОтвета</name>
     <title>
       <key>ru</key>
-      <value>Черновик по номенклатуре</value>
+      <value>Черновик ответа</value>
     </title>
     <id>175</id>
     <use>
@@ -3669,7 +3760,7 @@
     </use>
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
-        <name>Черновик</name>
+        <name>ПолучитьЧерновикОтвета</name>
       </handler>
     </action>
     <currentRowUse>Auto</currentRowUse>

@@ -52,11 +52,13 @@
   <roles>Role.ОператорПоддержки</roles>
   <commonModules>CommonModule.ИОО_ИнтеграцияLLM</commonModules>
   <commonModules>CommonModule.ИОО_ОбработкаОбращений</commonModules>
+  <commonModules>CommonModule.ИОО_АналитикаОбработкиОбращений</commonModules>
   <commonModules>CommonModule.ИОО_РаботаСПочтой</commonModules>
-  <commonModules>CommonModule.ДемонстрационныеДанныеВызовСервера</commonModules>
   <commonModules>CommonModule.ИОО_Обезличивание</commonModules>
   <commonModules>CommonModule.ИОО_ОбщегоНазначенияСервер</commonModules>
   <commonModules>CommonModule.ИОО_КэшСерверПовтИсп</commonModules>
+  <commonModules>CommonModule.ДемонстрационныеДанныеВызовСервера</commonModules>
+  <commonModules>CommonModule.ИОО_ДиалогСLLM</commonModules>
   <httpServices>HTTPService.ИОО_ПриемОбращений</httpServices>
   <scheduledJobs>ScheduledJob.ИОО_ПолучениеПочты</scheduledJobs>
   <constants>Constant.ИОО_АктивныйПрофильLLM</constants>

@@ -17,27 +17,11 @@
   <useStandardCommands>true</useStandardCommands>
   <editType>InDialog</editType>
   <dataLockControlMode>Managed</dataLockControlMode>
-  <resources uuid="3d7d656a-b2d8-4120-a6cc-76e91be4f2f4">
-    <name>ДатаГенерации</name>
-    <synonym>
-      <key>ru</key>
-      <value>Дата генерации</value>
-    </synonym>
-    <type>
-      <types>Date</types>
-      <dateQualifiers/>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-    <fillValue xsi:type="core:UndefinedValue"/>
-  </resources>
   <resources uuid="e241fea3-c1e6-40da-8c57-ffb8a9f63103">
-    <name>ТекстОтвета</name>
+    <name>ТекстСообщения</name>
     <synonym>
       <key>ru</key>
-      <value>Текст ответа</value>
+      <value>Текст сообщения</value>
     </synonym>
     <type>
       <types>String</types>
@@ -60,6 +44,21 @@
       <stringQualifiers>
         <length>100</length>
       </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0bc1a962-c3fd-43f5-9741-2c1c361ecc0e">
+    <name>УчастникДиалога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник диалога</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИОО_УчастникиДиалога</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -90,7 +89,27 @@
       <value>Уникальный идентификатор</value>
     </synonym>
     <type>
-      <types>UUID</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="f5f90b34-9773-4be8-8a83-782139321bdf">
+    <name>ДатаСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата сообщения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

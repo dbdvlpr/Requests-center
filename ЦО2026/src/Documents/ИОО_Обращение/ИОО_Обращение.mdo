@@ -502,6 +502,56 @@
     <indexing>Index</indexing>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="2ecad98f-3979-5b12-a396-1e5f6c9afd62">
+    <name>ХешТекста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удалить хеш текста</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fa668398-15aa-4894-8bcd-2c3a8782b16d">
+    <name>СрокОбработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок обработки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="717c1db8-aad9-45d8-866f-3c96d1a023e9">
+    <name>Эскалирована</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эскалирована</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <attributes uuid="0b14b442-96bb-57e3-b739-ae71efca9e32">
     <name>ПояснениеНазначения</name>
     <synonym>
@@ -666,23 +716,6 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="2ecad98f-3979-5b12-a396-1e5f6c9afd62">
-    <name>ХешТекста</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить хеш текста</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>64</length>
-      </stringQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue"/>
-    <dataHistory>Use</dataHistory>
-  </attributes>
   <attributes uuid="840c522e-5677-46e1-9139-b8c5df13cab1">
     <name>УровеньЭмоциональностиИИ</name>
     <synonym>
@@ -709,39 +742,6 @@
       <stringQualifiers>
         <length>500</length>
       </stringQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="fa668398-15aa-4894-8bcd-2c3a8782b16d">
-    <name>СрокОбработки</name>
-    <synonym>
-      <key>ru</key>
-      <value>Срок обработки</value>
-    </synonym>
-    <type>
-      <types>Date</types>
-      <dateQualifiers>
-        <dateFractions>Date</dateFractions>
-      </dateQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="717c1db8-aad9-45d8-866f-3c96d1a023e9">
-    <name>Эскалирована</name>
-    <synonym>
-      <key>ru</key>
-      <value>Эскалирована</value>
-    </synonym>
-    <type>
-      <types>Boolean</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

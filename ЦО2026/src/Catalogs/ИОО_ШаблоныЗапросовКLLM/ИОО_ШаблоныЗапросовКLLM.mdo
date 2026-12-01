@@ -34,6 +34,7 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИОО_ШаблоныЗапросовКLLM.Form.ФормаЭлемента</defaultObjectForm>
   <attributes uuid="f2f584b8-8932-4832-836f-c9787da24362">
     <name>ТипЗадачи</name>
     <synonym>
@@ -207,4 +208,13 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
+  <forms uuid="59d48a66-75c8-4e24-bff8-b45f466a16ff">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
 </mdclass:Catalog>
