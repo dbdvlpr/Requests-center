@@ -87,6 +87,7 @@
   <catalogs>Catalog.ИОО_ШаблоныОтветов</catalogs>
   <catalogs>Catalog.ИОО_ШаблоныЗапросовКLLM</catalogs>
   <catalogs>Catalog.ИОО_ПримерыЗапросовКLLM</catalogs>
+  <catalogs>Catalog.Пользователи</catalogs>
   <documents>Document.ИОО_Обращение</documents>
   <enums>Enum.ИОО_ИсточникиСообщений</enums>
   <enums>Enum.ИОО_КатегорииДанных</enums>
