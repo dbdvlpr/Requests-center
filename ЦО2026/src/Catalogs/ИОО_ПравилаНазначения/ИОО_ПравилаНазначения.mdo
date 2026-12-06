@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e728ccf-3c50-47aa-b9a5-a57ce8783e1e">
+  <producedTypes>
+    <objectType typeId="6562ea73-50f4-43f8-914a-f20d4a3297ed" valueTypeId="e8819ce6-32b9-4a56-ab84-2009eb95d157"/>
+    <refType typeId="c346b534-2c75-427e-ac8f-02b11df2ebfb" valueTypeId="86b45e29-4ae6-45c9-a8e8-4e607fba323d"/>
+    <selectionType typeId="b7a86246-d622-47ec-a8ed-cbebbefdcd74" valueTypeId="f509a14f-5196-44ad-a92c-7d566d5a41fc"/>
+    <listType typeId="e2fbadc9-48c1-4e04-a249-d7b576f5e0dd" valueTypeId="f38e6737-b2c3-440a-8b5d-a8b35ad84d8a"/>
+    <managerType typeId="1c3e335f-e2f9-448f-b10f-f65f792eb59e" valueTypeId="8c8b0fa0-9c27-447f-ae23-912d5497a80d"/>
+  </producedTypes>
+  <name>ИОО_ПравилаНазначения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила назначения исполнителя (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Правило назначения исполнителя</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Правила назначения исполнителя</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="de866c30-0b97-4ddc-8a6b-11857e2f8741">
+    <name>ВесОсновногоТега</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вес основного тега</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="24f02958-ff80-452d-9142-e4509579c66a">
+    <name>ВесСмежногоТега</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вес смежного тега</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="87181227-f2f1-4142-9b5f-e90f57517492">
+    <name>ШтрафЗаОткрытоеОбращение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Штраф за открытое обращение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="efd22b0a-0c0c-4049-8d16-63f9c63d56a8">
+    <name>НадбавкаЗаСрочность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Надбавка за срочность</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ad2796e8-2c6b-4a77-8e9b-0e3e97de6bbb">
+    <name>ПорогСрочностиДляНадбавки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порог срочности для надбавки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1f89ac0d-617f-4b54-8e8d-523fec72a312">
+    <name>БаллНетКомпетенций</name>
+    <synonym>
+      <key>ru</key>
+      <value>Балл при отсутствии компетенций</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

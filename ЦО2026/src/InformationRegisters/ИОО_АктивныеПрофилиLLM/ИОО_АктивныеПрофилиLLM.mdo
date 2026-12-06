@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="90b53535-2ed5-48ef-9874-4598d2bfd07b">
+  <producedTypes>
+    <selectionType typeId="b5384dd3-3ae5-4d71-ace8-0802ee841cd0" valueTypeId="daf93bdc-c05e-4df4-88c5-e1dc356eb47f"/>
+    <listType typeId="75e24c79-9dad-4db2-a9dc-622cdce027a2" valueTypeId="151a4619-1cc9-4757-b202-a683a54d7054"/>
+    <managerType typeId="51d02dde-1554-4177-a088-f389d66f2827" valueTypeId="82a8469c-5e91-4a14-922b-eb34624089ba"/>
+    <recordSetType typeId="3d9c5105-56ef-45bd-890b-4e1ab429fd73" valueTypeId="dfb13b4c-908c-4d98-9e5b-e46c29b306ee"/>
+    <recordKeyType typeId="b0eac253-5361-4acd-96ce-f3101c41893c" valueTypeId="bc08f38b-979c-49b9-a699-2f44661d73c1"/>
+    <recordType typeId="7d7d7083-4ede-43c0-b5cb-193cc7bf7800" valueTypeId="9ee97b26-3a43-4002-86bc-e9956e5b289f"/>
+    <recordManagerType typeId="ba6b9910-03a5-4bd8-9a8c-65a4523baca4" valueTypeId="e489b520-d6ba-4372-9c58-cf44248dc257"/>
+  </producedTypes>
+  <name>ИОО_АктивныеПрофилиLLM</name>
+  <synonym>
+    <key>ru</key>
+    <value>Активные профили LLM по задачам (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Активный профиль LLM по задаче</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Активные профили LLM по задачам</value>
+  </listPresentation>
+  <resources uuid="c578d13a-ae24-4012-bfae-55d98eddd723">
+    <name>Профиль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Профиль LLM</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ПрофилиLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ea5583ca-445d-40d4-99a7-96a1fbc5ecd6">
+    <name>Обновлено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновлено</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="78cfd7dc-364f-48b1-b4fd-51211914db85">
+    <name>Назначение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Назначение</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИОО_ТипыЗадачLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

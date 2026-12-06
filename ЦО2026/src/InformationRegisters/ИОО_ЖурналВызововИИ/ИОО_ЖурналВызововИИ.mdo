@@ -12,7 +12,7 @@
   <name>ИОО_ЖурналВызововИИ</name>
   <synonym>
     <key>ru</key>
-    <value>ИОО журнал вызовов ИИ</value>
+    <value>Журнал вызовов ИИ (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <editType>InDialog</editType>

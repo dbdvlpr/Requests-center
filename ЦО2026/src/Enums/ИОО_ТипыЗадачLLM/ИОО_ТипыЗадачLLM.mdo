@@ -8,7 +8,7 @@
   <name>ИОО_ТипыЗадачLLM</name>
   <synonym>
     <key>ru</key>
-    <value>Типы задач LLM</value>
+    <value>Типы задач LLM (ИОО)</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

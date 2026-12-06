@@ -10,7 +10,7 @@
   <name>ИОО_ПровайдерыLLM</name>
   <synonym>
     <key>ru</key>
-    <value>Провайдеры LLM</value>
+    <value>Провайдеры LLM (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
@@ -50,6 +50,13 @@
       <description>OpenAI-совместимый</description>
       <code xsi:type="core:StringValue">
         <value>openai</value>
+      </code>
+    </items>
+    <items id="8c7386f9-fe1e-4aa5-b41d-1ba6bcd20a05">
+      <name>СобственныйСервис</name>
+      <description>Собственный сервис</description>
+      <code xsi:type="core:StringValue">
+        <value>custom</value>
       </code>
     </items>
   </predefined>
@@ -155,6 +162,114 @@
     </synonym>
     <type>
       <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0aff84ca-b28a-4ec8-89c1-a653881810fb">
+    <name>ПутьЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Путь запроса</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e57bcfb8-a137-471a-aee2-e2b20c2cd64e">
+    <name>ПолеМодели</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поле модели в теле запроса</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fec51627-5f9f-473f-8f9a-304a8f853a77">
+    <name>ПолеТекстаОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поле текста в ответе</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="12e86208-f4f2-4744-968f-624ee346c225">
+    <name>ПолеПризнакаОбрезки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поле признака обрезки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="10f0e8fa-fd3c-4796-a8e8-0cb09c1b8a5b">
+    <name>ЗначениеОбрезки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение признака обрезки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c87b0a7a-455b-4ea9-aa07-040181a9b2c9">
+    <name>ИмяЗаголовкаКаталога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заголовок каталога</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

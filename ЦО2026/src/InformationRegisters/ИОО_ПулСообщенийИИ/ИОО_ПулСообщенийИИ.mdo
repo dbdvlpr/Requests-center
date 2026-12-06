@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="53df7f3b-4e37-4945-b02e-1b31025d1d7a">
+  <producedTypes>
+    <selectionType typeId="9ce47ff6-83ab-4919-aea5-b5ca55a8e0e6" valueTypeId="1a948b22-1579-4b7d-91ef-dd0a513d794f"/>
+    <listType typeId="e3d12a3c-58e2-4963-851d-26461683a6d9" valueTypeId="8991d50c-ccc9-4824-bf72-3bba931840a7"/>
+    <managerType typeId="c2c80365-3971-453a-a957-0d6b9a00f40b" valueTypeId="46ea2bc5-2b72-4747-bd79-2cecc26a25ff"/>
+    <recordSetType typeId="a183fcdd-d1e8-4d1b-a888-be3691673ec7" valueTypeId="def0db2e-0091-4693-b2f9-92e710bda142"/>
+    <recordKeyType typeId="ce16456b-125c-4487-8845-c8ee3dfb2c48" valueTypeId="df7b9909-3d4a-4867-a339-65655341d59d"/>
+    <recordType typeId="eee7e64b-8a39-4eb4-9468-6d66bf25eaee" valueTypeId="62e8ea31-e487-4738-9b7a-a232709ae486"/>
+    <recordManagerType typeId="3aca7848-b19a-4a50-a5b0-f1ed210f0991" valueTypeId="eda37a01-4d68-4c28-950d-bf92b258f633"/>
+  </producedTypes>
+  <name>ИОО_ПулСообщенийИИ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пул сообщений ИИ (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Сообщение ИИ в пуле</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Сообщения ИИ в пуле</value>
+  </listPresentation>
+  <resources uuid="d3f116e9-d4fc-46c1-9f4f-b3dad8a7bea0">
+    <name>ТекстСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст сообщения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8a92b92d-84e4-4391-bca4-d9c707183947">
+    <name>ДанныеJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные JSON</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="0052b676-db52-4b4b-9f12-8057bcdff455">
+    <name>МодельИИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель ИИ</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="896b503c-2ec5-4b17-a68e-73985ec0a69d">
+    <name>УчастникДиалога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник диалога</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИОО_УчастникиДиалога</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="f563c42d-08cd-40c6-aafc-a91efaf0f277">
+    <name>ТипЗадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип задачи</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИОО_ТипыЗадачLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="794a72f3-c54f-4183-be8d-c1f812aa8957">
+    <name>Обращение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обращение</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ИОО_Обращение</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="d0f838b5-8a95-49b7-8681-00bdc27ca437">
+    <name>УникальныйИдентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уникальный идентификатор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="009c49f0-dc9a-4055-a0e3-82283dbfc6a2">
+    <name>ДатаСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата сообщения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

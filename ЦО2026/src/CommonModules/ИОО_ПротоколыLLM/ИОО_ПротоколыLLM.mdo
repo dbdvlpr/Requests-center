@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94ecf530-f093-47e1-9d1e-fc664e93115a">
+  <name>ИОО_ПротоколыLLM</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протоколы LLM (ИОО)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

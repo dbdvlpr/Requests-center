@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e28ff002-ec32-45f4-876d-d1083eda80f2">
+  <name>ИОО_РаботаСЗвонками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа со звонками (ИОО)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

@@ -8,7 +8,7 @@
   <name>ИОО_ТипыПараметров</name>
   <synonym>
     <key>ru</key>
-    <value>Типы параметров</value>
+    <value>Типы параметров (ИОО)</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

@@ -10,7 +10,7 @@
   <name>ИОО_СтатусыОбращений</name>
   <synonym>
     <key>ru</key>
-    <value>Статусы обращений</value>
+    <value>Статусы обращений (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>

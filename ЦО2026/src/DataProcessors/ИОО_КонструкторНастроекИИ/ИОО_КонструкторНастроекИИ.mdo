@@ -7,7 +7,7 @@
   <name>ИОО_КонструкторНастроекИИ</name>
   <synonym>
     <key>ru</key>
-    <value>Конструктор настроек ИИ</value>
+    <value>Конструктор настроек ИИ (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <defaultForm>DataProcessor.ИОО_КонструкторНастроекИИ.Form.Форма</defaultForm>

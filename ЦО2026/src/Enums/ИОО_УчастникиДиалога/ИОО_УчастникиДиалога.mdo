@@ -8,7 +8,7 @@
   <name>ИОО_УчастникиДиалога</name>
   <synonym>
     <key>ru</key>
-    <value>ИОО участники диалога</value>
+    <value>Участники диалога (ИОО)</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

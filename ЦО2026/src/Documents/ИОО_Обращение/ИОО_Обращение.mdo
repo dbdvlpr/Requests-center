@@ -10,7 +10,7 @@
   <name>ИОО_Обращение</name>
   <synonym>
     <key>ru</key>
-    <value>Обращение</value>
+    <value>Обращение (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Document.ИОО_Обращение.StandardAttribute.Number</inputByString>
@@ -188,10 +188,10 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="a16f18d1-b3a8-5f76-a6be-60ff2ec5c39d">
-    <name>ОценкаПриоритета</name>
+    <name>СрочностьТекста</name>
     <synonym>
       <key>ru</key>
-      <value>Оценка приоритета</value>
+      <value>Срочность текста</value>
     </synonym>
     <type>
       <types>Number</types>
@@ -551,152 +551,6 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="0b14b442-96bb-57e3-b739-ae71efca9e32">
-    <name>ПояснениеНазначения</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить пояснение назначения</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers/>
-    </type>
-    <multiLine>true</multiLine>
-    <extendedEdit>true</extendedEdit>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="71c2b6ad-0516-55bc-89d9-ad6942447425">
-    <name>ПояснениеПриоритета</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить пояснение приоритета</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers/>
-    </type>
-    <multiLine>true</multiLine>
-    <extendedEdit>true</extendedEdit>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="1c525bae-59d7-5dc8-be78-d500282831a6">
-    <name>ОценкаНазначения</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить оценка назначения</value>
-    </synonym>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>6</precision>
-      </numberQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:NumberValue">
-      <value>0</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="4590a25a-30ff-5db1-b1dc-c40518be8e87">
-    <name>ЧерновикОтвета</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить черновик ответа</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers/>
-    </type>
-    <multiLine>true</multiLine>
-    <extendedEdit>true</extendedEdit>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="b11c0f8a-fe35-5a8d-a975-013aeceb5cf5">
-    <name>ИсполнительИИ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить исполнитель ИИ</value>
-    </synonym>
-    <type>
-      <types>CatalogRef.Сотрудники</types>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="17af9ca2-9e2c-5d85-99c8-a05ad4a9cfbf">
-    <name>СрочностьИИ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить срочность ИИ</value>
-    </synonym>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>1</precision>
-        <nonNegative>true</nonNegative>
-      </numberQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:NumberValue">
-      <value>0</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="a02247b4-ae1a-5339-9441-d155c6a59dda">
-    <name>ПриоритетИИ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить приоритет ИИ</value>
-    </synonym>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>1</precision>
-        <nonNegative>true</nonNegative>
-      </numberQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:NumberValue">
-      <value>0</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="104cc3d4-56ee-5d64-a3b9-2042147428f6">
-    <name>КатегорияИИ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить категория ИИ</value>
-    </synonym>
-    <type>
-      <types>CatalogRef.ИОО_КатегорииОбращений</types>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
   <attributes uuid="5204fe65-cf6b-523d-8628-31cd545e4be8">
     <name>АдресОтвета</name>
     <synonym>
@@ -715,39 +569,6 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="840c522e-5677-46e1-9139-b8c5df13cab1">
-    <name>УровеньЭмоциональностиИИ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалить уровень эмоциональности ИИ</value>
-    </synonym>
-    <type>
-      <types>CatalogRef.ИОО_УровниЭмоциональности</types>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="da68ccd5-9af4-4616-a7f9-ad76adfb44dd">
-    <name>КлючевыеСловаИИ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Ключевые слова от модели</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>500</length>
-      </stringQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
   <attributes uuid="1eb3cfad-e441-4a55-9037-12357bf55c6b">
     <name>Ответственный</name>
     <synonym>
@@ -756,6 +577,51 @@
     </synonym>
     <type>
       <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="06148ebb-1b55-4539-9825-e96c4cd1e659">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b762decc-ea36-40ee-877b-aa746b2fc05d">
+    <name>СхемаКлассификации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема классификации</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_СхемыКлассификации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="09ef4830-dfba-4f5d-907c-70d74e3d4c4a">
+    <name>ТребуетсяУточнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требуется уточнение</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -777,13 +643,6 @@
     <synonym>
       <key>ru</key>
       <value>Обращения</value>
-    </synonym>
-  </forms>
-  <forms uuid="c5cc3c06-fdd0-481c-8a34-6f309b542065">
-    <name>ФормаДиалогаСИИ</name>
-    <synonym>
-      <key>ru</key>
-      <value>Диалог с ИИ</value>
     </synonym>
   </forms>
   <tabularSections uuid="4f0c270f-dea9-46be-a2f5-f10efb00d20d">

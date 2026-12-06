@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f6183a77-9436-493f-bfa9-87790ed7836b">
+  <producedTypes>
+    <objectType typeId="11ebd008-33cf-4d02-991f-da1e66f5ed3d" valueTypeId="94368c10-098a-4936-96f2-8b78673121e7"/>
+    <refType typeId="b53a3a24-89dc-4808-9ce3-a6e63371449f" valueTypeId="5ab20dc4-e174-45a0-b379-e5960b312fa2"/>
+    <selectionType typeId="23153780-29f3-4d83-b0f0-83c36fa65e00" valueTypeId="59690660-af29-4e3b-a683-2efdadf4bb9b"/>
+    <listType typeId="6e511d2a-85a6-4d57-8ae7-780b678aa7ad" valueTypeId="76699b10-c616-49f5-a495-edbe89f2afa0"/>
+    <managerType typeId="45ee0f73-2700-48ca-bd31-ea3f71c6adae" valueTypeId="c769cc64-1840-4d1b-a606-ca2b605bbd00"/>
+  </producedTypes>
+  <name>ИОО_АссистентыИИ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ассистенты ИИ (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Ассистент ИИ</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Ассистенты ИИ</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="cbb8c4fc-761e-40ff-993e-c2960596e639">
+    <name>ПрофильLLM</name>
+    <synonym>
+      <key>ru</key>
+      <value>Профиль LLM</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ПрофилиLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="13a0f41b-0827-4c5a-b86b-f42f13308bc9">
+    <name>РежимРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим работы</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИОО_РежимыРаботыАссистента</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9a7cce9e-7f97-444f-b5f7-b4ad3ee99d31">
+    <name>ШаблонЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон запроса</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ШаблоныЗапросовКLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3e7d2cca-c50d-48dd-9c1b-1321d0044673">
+    <name>БазаЗнаний</name>
+    <synonym>
+      <key>ru</key>
+      <value>База знаний</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_БазыЗнанийRAG</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="639f3f3e-b2bd-4020-873b-0410ab276c4d">
+    <name>Активен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e0a42512-ded7-44ed-91fa-5918972cabd0">
+    <name>ПрофильПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ассистент по умолчанию</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

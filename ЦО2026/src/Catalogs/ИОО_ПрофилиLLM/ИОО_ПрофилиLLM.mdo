@@ -10,7 +10,7 @@
   <name>ИОО_ПрофилиLLM</name>
   <synonym>
     <key>ru</key>
-    <value>Профили LLM</value>
+    <value>Профили LLM (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>

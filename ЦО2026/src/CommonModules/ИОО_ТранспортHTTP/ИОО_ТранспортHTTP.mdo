@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="454716ba-f3fd-46cc-a64b-58ebfddd497c">
+  <name>ИОО_ТранспортHTTP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Транспорт HTTP для сервисов ИИ (ИОО)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

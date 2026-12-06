@@ -3,7 +3,7 @@
   <name>ИОО_ОбщегоНазначенияСервер</name>
   <synonym>
     <key>ru</key>
-    <value>ИОО общего назначения сервер</value>
+    <value>Серверные функции общего назначения (ИОО)</value>
   </synonym>
   <server>true</server>
   <externalConnection>true</externalConnection>

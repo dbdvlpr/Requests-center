@@ -3,7 +3,7 @@
   <name>ИОО_РаботаСПочтой</name>
   <synonym>
     <key>ru</key>
-    <value>ИОО работа с почтой</value>
+    <value>Работа с почтой (ИОО)</value>
   </synonym>
   <server>true</server>
   <externalConnection>true</externalConnection>

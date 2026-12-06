@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b33cdd0b-bbb1-4239-85df-53ac7557f3aa">
+  <producedTypes>
+    <objectType typeId="18c39b10-0886-4ac0-a2cd-8dcbb51d1a5d" valueTypeId="c16a9bf4-abee-4a2a-a153-1d9265651f88"/>
+    <managerType typeId="9d02727b-51fb-43df-a335-da92a2c46106" valueTypeId="7abcb8b2-0ec9-4d07-9241-b6dc20134a10"/>
+  </producedTypes>
+  <name>ИОО_НастройкаАссистентовИИ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка ассистентов ИИ (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ИОО_НастройкаАссистентовИИ.Form.Форма</defaultForm>
+  <forms uuid="8e8d0b7c-af18-4a7d-924e-2f0aa8542865">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка ассистентов ИИ</value>
+    </synonym>
+  </forms>
+</mdclass:DataProcessor>

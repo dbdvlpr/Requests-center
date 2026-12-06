@@ -10,7 +10,7 @@
   <name>ИОО_СпособыОтвета</name>
   <synonym>
     <key>ru</key>
-    <value>Способы ответа</value>
+    <value>Способы ответа (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>

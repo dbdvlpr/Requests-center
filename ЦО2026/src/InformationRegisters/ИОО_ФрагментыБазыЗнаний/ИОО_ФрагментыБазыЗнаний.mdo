@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="13cdf6aa-3fd3-40fd-ad97-2ba91694c036">
+  <producedTypes>
+    <selectionType typeId="cbd2ffaf-ff19-4a40-bc4c-0591a5887b8a" valueTypeId="93432061-de7f-428e-a4e0-710159df5d2a"/>
+    <listType typeId="5850a1b3-33b4-45fb-9e75-e797b6586d35" valueTypeId="1d530bae-14a4-4060-9507-5f570055047b"/>
+    <managerType typeId="6d308960-27b6-47aa-8d4e-2b38b43d45b0" valueTypeId="98d92ff1-6d79-40d3-945d-cb3387a2e586"/>
+    <recordSetType typeId="a5994b27-c9dc-44b8-a0b9-dcd6db74098f" valueTypeId="ada71f57-cae2-4a23-aeab-2ca65cdb10a2"/>
+    <recordKeyType typeId="006674cb-1c70-426d-81ae-4599967bf0ed" valueTypeId="072c5ab3-52dc-49a1-aad5-4028432c879b"/>
+    <recordType typeId="9002beaf-40b8-424f-9a6c-43a2612b2dba" valueTypeId="2c75c121-7b74-4b5e-9ab1-a79327b33367"/>
+    <recordManagerType typeId="9ca4aeaf-fcd1-4a85-b382-30403ca4e046" valueTypeId="ed2a1acc-f163-4191-8370-0499be461cfd"/>
+  </producedTypes>
+  <name>ИОО_ФрагментыБазыЗнаний</name>
+  <synonym>
+    <key>ru</key>
+    <value>Фрагменты базы знаний RAG (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Фрагмент базы знаний RAG</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Фрагменты баз знаний RAG</value>
+  </listPresentation>
+  <resources uuid="2934576f-8b1c-488f-8af7-76ecc74ff5e2">
+    <name>Текст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст фрагмента</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3952bd61-f107-4822-9347-01b3e19de7ba">
+    <name>Вектор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вектор (JSON)</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="d54b1a31-8534-4e60-9008-ed93efe257c6">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="0ac2eb90-aaca-4c05-b299-1578d7c34773">
+    <name>Хэш</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хэш</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3c509957-b2ed-4871-a9d4-a9ead3a0df20">
+    <name>МетаданныеJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Метаданные (JSON)</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="ea80ddf0-926f-481e-9d49-6ee0def571fa">
+    <name>ЭталонныйПример</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эталонный пример (few-shot)</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="eea55a20-bb92-4e59-a7d5-8c99c2ca8aef">
+    <name>Категория</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эталонная категория</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_КатегорииОбращений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="3eeb3e1f-5619-471d-bcfc-c9d7d736e2b6">
+    <name>Срочность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эталонная срочность</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0d4da088-f13f-4cbe-9fa2-6277380ba3e1">
+    <name>Тональность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эталонная тональность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_УровниЭмоциональности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="6b3437c5-3688-4da8-9e90-85ce35f33d74">
+    <name>БазаЗнаний</name>
+    <synonym>
+      <key>ru</key>
+      <value>База знаний</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_БазыЗнанийRAG</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="3dc3878f-94f9-4359-95a6-539e2f79b4b3">
+    <name>НомерФрагмента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер фрагмента</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

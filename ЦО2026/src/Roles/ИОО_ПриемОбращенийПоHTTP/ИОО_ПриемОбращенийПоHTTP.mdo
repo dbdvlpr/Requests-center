@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1cabc1cb-b655-43d0-8177-a69ad21818ac">
+  <name>ИОО_ПриемОбращенийПоHTTP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Прием обращений по HTTP (ИОО)</value>
+  </synonym>
+</mdclass:Role>
