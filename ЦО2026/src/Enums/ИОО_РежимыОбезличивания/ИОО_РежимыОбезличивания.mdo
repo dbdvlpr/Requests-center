@@ -8,7 +8,7 @@
   <name>ИОО_РежимыОбезличивания</name>
   <synonym>
     <key>ru</key>
-    <value>Режимы обезличивания</value>
+    <value>Режимы обезличивания (ИОО)</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

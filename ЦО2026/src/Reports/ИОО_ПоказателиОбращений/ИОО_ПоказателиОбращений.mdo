@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ad180356-f526-4de3-98d1-df666d71842d">
+  <producedTypes>
+    <objectType typeId="a1844f4c-7e33-4bf3-9b5f-128722128469" valueTypeId="2c0e0c06-1a9f-4cd5-8e8a-d04a9362032c"/>
+    <managerType typeId="5375e3f9-2900-4566-88d9-dbfb7ec9da1f" valueTypeId="9e24c87e-8ae8-4fa9-8a65-0b4759b31410"/>
+  </producedTypes>
+  <name>ИОО_ПоказателиОбращений</name>
+  <synonym>
+    <key>ru</key>
+    <value>ИОО показатели обращений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ИОО_ПоказателиОбращений.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="c2e3e41d-9533-4686-baea-4463881eaa2b">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

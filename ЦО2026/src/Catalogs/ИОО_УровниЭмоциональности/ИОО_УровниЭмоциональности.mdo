@@ -10,7 +10,7 @@
   <name>ИОО_УровниЭмоциональности</name>
   <synonym>
     <key>ru</key>
-    <value>Уровни эмоциональности</value>
+    <value>Уровни эмоциональности (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>

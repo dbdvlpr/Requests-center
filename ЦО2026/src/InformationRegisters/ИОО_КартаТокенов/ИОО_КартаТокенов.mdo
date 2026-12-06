@@ -12,7 +12,7 @@
   <name>ИОО_КартаТокенов</name>
   <synonym>
     <key>ru</key>
-    <value>Карта токенов обезличивания</value>
+    <value>Карта токенов обезличивания (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <editType>InDialog</editType>

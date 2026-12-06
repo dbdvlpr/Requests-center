@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4af6d09b-a63b-4e4d-9c12-9d83cb0aa288">
+  <producedTypes>
+    <objectType typeId="7ed5db20-3329-4f54-8b84-ba523407d352" valueTypeId="a53dd6ff-bb79-47fa-8bef-8ecb94cb9a1f"/>
+    <refType typeId="6b006e2e-94f8-475d-8284-74e83b43f6f1" valueTypeId="bd5bcf7e-dfba-439a-a001-2652b8f7d9fe"/>
+    <selectionType typeId="0424e39c-6e34-413a-90b2-d0ce64083f07" valueTypeId="009d63a8-6074-49c2-8a05-cc61502e12a7"/>
+    <listType typeId="c2da5b82-ec9d-4f69-bd15-7ee9800adf23" valueTypeId="5408c66a-e39f-481f-91ea-ea7f45adf040"/>
+    <managerType typeId="e068c562-5113-4a11-9465-148c13aad3e9" valueTypeId="0888adcb-b413-4ceb-8fc7-beae1f2cffc7"/>
+  </producedTypes>
+  <name>ИОО_ПравилаПриоритета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Правила расчета приоритета (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Правило расчета приоритета</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Правила расчета приоритета</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="20420194-cc12-4e0d-a57f-ebef521faab7">
+    <name>МаксимальныйПриоритет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальный приоритет</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d5f96515-b98c-49b7-8cda-c2824bbe4acf">
+    <name>ПорогСрочностиДляНадбавки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порог срочности для надбавки за уровень</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="83128cb4-ba8c-4c9d-b07a-cb034cb4c552">
+    <name>НадбавкаЗаУровеньКонтрагента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Надбавка за уровень контрагента</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0215b36d-7f7e-4c99-a5a8-7e8544946f73">
+    <name>МинимальнаяСрочность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Минимальная срочность</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5751112a-a494-40dd-b52d-a32af129356c">
+    <name>МаксимальнаяСрочность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальная срочность</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="37ef6fe1-d65c-4f9e-b473-824e49700c21">
+    <name>СрочностьПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срочность по умолчанию</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a70582f8-c7e4-49a8-af49-a3aa83921e4b">
+    <name>МинимальныйРангКонтрагента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Минимальный ранг контрагента для надбавки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="79ea9ae3-2949-4250-8aa6-1973d0d43314">
+    <name>ТональностьПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тональность по умолчанию</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_УровниЭмоциональности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="507f86ff-1256-47a7-8aeb-eb0a650c4794">
+    <producedTypes>
+      <objectType typeId="a60aff6a-9503-4595-bd6c-3b659d08faf0" valueTypeId="c99418d7-2c42-40b7-9c4e-4b2724023c69"/>
+      <rowType typeId="e9235b0a-78b1-45e7-949f-f4cfe7dc0cfc" valueTypeId="00a8463e-5c53-418d-8cb4-31ea668e3810"/>
+    </producedTypes>
+    <name>НадбавкиЗаТон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Надбавки за тональность</value>
+    </synonym>
+    <attributes uuid="63a3073e-264f-41a3-803b-e80896c559f9">
+      <name>Тональность</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тональность</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ИОО_УровниЭмоциональности</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5c25bd68-951a-413b-91af-324e28e24bec">
+      <name>Надбавка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Надбавка к приоритету</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>1</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

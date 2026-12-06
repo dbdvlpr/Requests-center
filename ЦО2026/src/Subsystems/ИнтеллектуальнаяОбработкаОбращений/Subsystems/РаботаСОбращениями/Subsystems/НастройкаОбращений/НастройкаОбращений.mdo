@@ -19,6 +19,12 @@
   <content>Catalog.ИОО_УровниЭмоциональности</content>
   <content>Catalog.ИОО_ПриоритетыКонтрагентов</content>
   <content>Catalog.ИОО_ТегиКомпетенций</content>
-  <content>DataProcessor.НастройкиПодключения</content>
+  <content>DataProcessor.ИОО_НастройкиПодключения</content>
+  <content>InformationRegister.ИОО_ЦеныИОстаткиНоменклатуры</content>
+  <content>Catalog.Организации</content>
+  <content>Catalog.ИОО_СхемыКлассификации</content>
+  <content>Catalog.ИОО_ПравилаПриоритета</content>
+  <content>Catalog.ИОО_ПравилаНазначения</content>
+  <content>Enum.ИОО_ТипыПолейСхемы</content>
   <parentSubsystem>Subsystem.ИнтеллектуальнаяОбработкаОбращений.Subsystem.РаботаСОбращениями</parentSubsystem>
 </mdclass:Subsystem>

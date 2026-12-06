@@ -24,6 +24,15 @@
       <httpMethod>POST</httpMethod>
       <handler>Создать</handler>
     </methods>
+    <methods uuid="e96f9f22-908f-4fef-a194-fd0b41248b0e">
+      <name>Опции</name>
+      <synonym>
+        <key>ru</key>
+        <value>Опции</value>
+      </synonym>
+      <httpMethod>OPTIONS</httpMethod>
+      <handler>ОпцииСоздать</handler>
+    </methods>
   </urlTemplates>
   <urlTemplates uuid="dafb34a8-144d-5200-959f-3d6350db7640">
     <name>Статус</name>
@@ -39,6 +48,15 @@
         <value>GET</value>
       </synonym>
       <handler>Статус</handler>
+    </methods>
+    <methods uuid="f6d57f36-6724-4c6b-90cf-b852df84108c">
+      <name>Опции</name>
+      <synonym>
+        <key>ru</key>
+        <value>Опции</value>
+      </synonym>
+      <httpMethod>OPTIONS</httpMethod>
+      <handler>ОпцииСтатус</handler>
     </methods>
   </urlTemplates>
 </mdclass:HTTPService>

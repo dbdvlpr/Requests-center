@@ -3,7 +3,7 @@
   <name>ИОО_ИнтеграцияLLM</name>
   <synonym>
     <key>ru</key>
-    <value>ИОО интеграция LLM</value>
+    <value>Интеграция с LLM (ИОО)</value>
   </synonym>
   <server>true</server>
   <externalConnection>true</externalConnection>

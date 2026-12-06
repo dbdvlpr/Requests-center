@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b68bd7ec-06ec-4628-889f-69f1ed884879">
+  <producedTypes>
+    <managerType typeId="5206a6a0-8def-4844-aaa7-f950109ff316" valueTypeId="7df8c5fe-6214-4dd6-b061-ba7ebad7ad85"/>
+    <valueManagerType typeId="21038d01-68f7-4697-b049-83a14f3439bf" valueTypeId="95051d15-8dda-40ca-8dbd-c4a20b96437f"/>
+    <valueKeyType typeId="6165d7be-818a-4300-91d1-0562c1954bfc" valueTypeId="dd2af744-03c6-4ed4-8029-6fe7ed30dd87"/>
+  </producedTypes>
+  <name>ИОО_ПорогВысокогоПриоритета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порог высокого приоритета (ИОО)</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>1</precision>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

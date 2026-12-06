@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe1b19f6-fe49-4b9f-a953-30c36cf4cc81">
+  <producedTypes>
+    <refType typeId="73d4389e-54f9-4b4a-a942-eb19d10f0e17" valueTypeId="c246090d-1d49-4ebc-ae1f-fc65a0590aab"/>
+    <listType typeId="dae35615-546f-4309-81ba-b9b2b5935a34" valueTypeId="9ffe07b7-833b-49b5-b383-1b8c4394d381"/>
+    <managerType typeId="fc0b2cf5-8b19-49b9-a0d1-41263cbb7273" valueTypeId="a428f48f-fec6-4fc0-8f73-f228237ff48e"/>
+  </producedTypes>
+  <name>ИОО_ТипыПолейСхемы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы полей схемы классификации (ИОО)</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="479a048b-db7e-4c33-b852-a3b83028fe38">
+    <name>Строка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Строка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ef086656-093e-4e33-9cce-d2665cd901c8">
+    <name>Число</name>
+    <synonym>
+      <key>ru</key>
+      <value>Число</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2d793a85-b8d4-46f8-b987-73c1db10a40d">
+    <name>Логическое</name>
+    <synonym>
+      <key>ru</key>
+      <value>Логическое</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="65d3d754-547d-4e1b-b019-8744958870f6">
+    <name>Перечисление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перечисление</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="65bb1b82-2e77-435c-b06f-201ccb0044c0">
+    <name>Ссылка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ссылка</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

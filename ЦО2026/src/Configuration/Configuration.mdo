@@ -50,21 +50,39 @@
   <roles>Role.ПолныеПрава</roles>
   <roles>Role.Руководитель</roles>
   <roles>Role.ОператорПоддержки</roles>
-  <commonModules>CommonModule.ИОО_ИнтеграцияLLM</commonModules>
-  <commonModules>CommonModule.ИОО_ОбработкаОбращений</commonModules>
-  <commonModules>CommonModule.ИОО_АналитикаОбработкиОбращений</commonModules>
-  <commonModules>CommonModule.ИОО_РаботаСПочтой</commonModules>
-  <commonModules>CommonModule.ИОО_Обезличивание</commonModules>
-  <commonModules>CommonModule.ИОО_ОбщегоНазначенияСервер</commonModules>
-  <commonModules>CommonModule.ИОО_КэшСерверПовтИсп</commonModules>
+  <roles>Role.ИОО_ПриемОбращенийПоHTTP</roles>
   <commonModules>CommonModule.ДемонстрационныеДанныеВызовСервера</commonModules>
+  <commonModules>CommonModule.ИОО_RAG</commonModules>
+  <commonModules>CommonModule.ИОО_SLA</commonModules>
+  <commonModules>CommonModule.ИОО_АналитикаОбработкиОбращений</commonModules>
+  <commonModules>CommonModule.ИОО_ПротоколыLLM</commonModules>
+  <commonModules>CommonModule.ИОО_ВнешнийLLMСервис</commonModules>
+  <commonModules>CommonModule.ИОО_ДиагностикаLLM</commonModules>
+  <commonModules>CommonModule.ИОО_РезультатыИИ</commonModules>
   <commonModules>CommonModule.ИОО_ДиалогСLLM</commonModules>
+  <commonModules>CommonModule.ИОО_ИнтеграцияLLM</commonModules>
+  <commonModules>CommonModule.ИОО_Классификация</commonModules>
+  <commonModules>CommonModule.ИОО_КонвейерLLM</commonModules>
+  <commonModules>CommonModule.ИОО_КэшСерверПовтИсп</commonModules>
+  <commonModules>CommonModule.ИОО_Обезличивание</commonModules>
+  <commonModules>CommonModule.ИОО_ОбработкаОбращений</commonModules>
+  <commonModules>CommonModule.ИОО_ОбщегоНазначенияСервер</commonModules>
+  <commonModules>CommonModule.ИОО_ПодборНоменклатуры</commonModules>
+  <commonModules>CommonModule.ИОО_РаботаСПочтой</commonModules>
+  <commonModules>CommonModule.ИОО_РезультатыLLM</commonModules>
+  <commonModules>CommonModule.ИОО_СхемыКлассификации</commonModules>
+  <commonModules>CommonModule.ИОО_ТранспортHTTP</commonModules>
+  <commonModules>CommonModule.ИОО_РаботаСЗвонками</commonModules>
   <httpServices>HTTPService.ИОО_ПриемОбращений</httpServices>
+  <httpServices>HTTPService.ИОО_ПриемЗвонков</httpServices>
   <scheduledJobs>ScheduledJob.ИОО_ПолучениеПочты</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ИОО_ЭскалацияОбращений</scheduledJobs>
   <constants>Constant.ИОО_АктивныйПрофильLLM</constants>
   <constants>Constant.ИОО_НазваниеКомпании</constants>
-  <constants>Constant.ИОО_ФорматОтветаJSON_Классификация</constants>
+  <constants>Constant.ИОО_ПорогВысокогоПриоритета</constants>
+  <catalogs>Catalog.Организации</catalogs>
   <catalogs>Catalog.ВидыКонтактнойИнформации</catalogs>
+  <catalogs>Catalog.Пользователи</catalogs>
   <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
@@ -83,11 +101,16 @@
   <catalogs>Catalog.ИОО_СтатусыОбращений</catalogs>
   <catalogs>Catalog.ИОО_ТегиКомпетенций</catalogs>
   <catalogs>Catalog.ИОО_УровниЭмоциональности</catalogs>
-  <catalogs>Catalog.ИОО_ТипыОбращений</catalogs>
-  <catalogs>Catalog.ИОО_ШаблоныОтветов</catalogs>
   <catalogs>Catalog.ИОО_ШаблоныЗапросовКLLM</catalogs>
   <catalogs>Catalog.ИОО_ПримерыЗапросовКLLM</catalogs>
+  <catalogs>Catalog.ИОО_БазыЗнанийRAG</catalogs>
+  <catalogs>Catalog.ИОО_АссистентыИИ</catalogs>
+  <catalogs>Catalog.ИОО_ПравилаПриоритета</catalogs>
+  <catalogs>Catalog.ИОО_ПравилаНазначения</catalogs>
+  <catalogs>Catalog.ИОО_СхемыКлассификации</catalogs>
+  <catalogs>Catalog.ИОО_ЗаписиЗвонков</catalogs>
   <documents>Document.ИОО_Обращение</documents>
+  <enums>Enum.ТипыКонтактнойИнформации</enums>
   <enums>Enum.ИОО_ИсточникиСообщений</enums>
   <enums>Enum.ИОО_КатегорииДанных</enums>
   <enums>Enum.ИОО_НазначенияНастроекИнтеграции</enums>
@@ -102,22 +125,26 @@
   <enums>Enum.ИОО_ТипыПараметров</enums>
   <enums>Enum.ИОО_УчастникиДиалога</enums>
   <enums>Enum.ИОО_ФункцииПрофиля</enums>
-  <enums>Enum.ТипыКонтактнойИнформации</enums>
   <enums>Enum.ИОО_ПричиныНеоднозначности</enums>
   <enums>Enum.ИОО_ОбластиПлейсхолдера</enums>
-  <dataProcessors>DataProcessor.НачальнаяСтраница</dataProcessors>
-  <dataProcessors>DataProcessor.РабочееМестоОператора</dataProcessors>
-  <dataProcessors>DataProcessor.ПанельРуководителя</dataProcessors>
-  <dataProcessors>DataProcessor.НастройкиПодключения</dataProcessors>
+  <enums>Enum.ИОО_РежимыРаботыАссистента</enums>
+  <enums>Enum.ИОО_ТипыПолейСхемы</enums>
+  <enums>Enum.ИОО_НазначенияПолейСхемы</enums>
+  <enums>Enum.ИОО_НаправленияЗвонков</enums>
+  <reports>Report.ИОО_ПоказателиОбращений</reports>
+  <dataProcessors>DataProcessor.ИОО_НачальнаяСтраница</dataProcessors>
+  <dataProcessors>DataProcessor.ИОО_ПанельРуководителя</dataProcessors>
+  <dataProcessors>DataProcessor.ИОО_НастройкиПодключения</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_КонструкторНастроекИИ</dataProcessors>
-  <dataProcessors>DataProcessor.РабочееМестоОператора1</dataProcessors>
+  <dataProcessors>DataProcessor.ИОО_РабочееМестоОператора</dataProcessors>
+  <dataProcessors>DataProcessor.ИОО_НастройкаАссистентовИИ</dataProcessors>
   <informationRegisters>InformationRegister.ИОО_ЖурналВызововИИ</informationRegisters>
-  <informationRegisters>InformationRegister.ИсправленияКлассификации</informationRegisters>
-  <informationRegisters>InformationRegister.ИОО_ПулСообщенийЧатаИИ</informationRegisters>
-  <informationRegisters>InformationRegister.ИОО_ПулЧерновиковОтветовИИ</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_ИсправленияКлассификации</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_СоответствиеРезультатовКлассификации</informationRegisters>
-  <informationRegisters>InformationRegister.ИОО_СоответствиеЧерновиковОтветов</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_КартаТокенов</informationRegisters>
-  <informationRegisters>InformationRegister.ИОО_ВопросыОбращения</informationRegisters>
-  <informationRegisters>InformationRegister.ИОО_УточненияОбращений</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_ФрагментыБазыЗнаний</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_АктивныеПрофилиLLM</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_ЦеныИОстаткиНоменклатуры</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_ПулСообщенийИИ</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_РезультатыИИ</informationRegisters>
 </mdclass:Configuration>

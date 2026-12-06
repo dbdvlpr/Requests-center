@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58685c47-da2d-4693-bdd3-540a2fddf902">
+  <producedTypes>
+    <objectType typeId="2f1d267d-c2c3-4978-892c-aba5d05853a6" valueTypeId="cb03c185-a25d-49a7-8ab2-a55f29cc017b"/>
+    <refType typeId="643e528f-28cf-4807-960c-3fa7213ce963" valueTypeId="9d75b2b7-e63d-47fb-a160-101fceef7127"/>
+    <selectionType typeId="f2870c26-e177-475e-a8e2-e7c5ca1ecb42" valueTypeId="4e7fc903-17c6-4708-893c-4ee789d4bcaf"/>
+    <listType typeId="d5f4e457-9589-41e4-91aa-2cea5ee50e61" valueTypeId="0a7797a0-fbb1-4672-a069-b72158122724"/>
+    <managerType typeId="6dded0ae-c04b-4f25-8905-3ad27a32e3b8" valueTypeId="a17df8d4-31b7-4a2b-af14-cfa263c30f69"/>
+  </producedTypes>
+  <name>ИОО_БазыЗнанийRAG</name>
+  <synonym>
+    <key>ru</key>
+    <value>Базы знаний RAG (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>База знаний RAG</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Базы знаний RAG</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="0c1c6b14-5028-47e1-a350-896d11f9f5b1">
+    <name>ПровайдерЭмбеддингов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Провайдер эмбеддингов</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ПровайдерыLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="044cd54a-d364-423d-86a4-38232f77e0c1">
+    <name>МодельЭмбеддингов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель эмбеддингов</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="87b1b6c8-94a7-4577-a4d6-5ecc02b6b386">
+    <name>РазмерЧанка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размер чанка, символов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="04e65a9d-6fd8-4bcd-b43f-bb36ee9e147f">
+    <name>Перекрытие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перекрытие чанков</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f417e4a2-e74d-49ca-ac14-70b59b72b62a">
+    <name>КоличествоФрагментов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество фрагментов (Top-K)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0e67c712-de68-46a1-a9b7-89ac1b65b320">
+    <name>ПорогРелевантности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порог релевантности</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4ab43ad9-9a58-444c-aa05-96d3f35ec824">
+    <name>Активна</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активна</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="71146a43-e486-4c82-a0ec-c37003bffd70">
+    <name>СхемаКлассификации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема классификации</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_СхемыКлассификации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

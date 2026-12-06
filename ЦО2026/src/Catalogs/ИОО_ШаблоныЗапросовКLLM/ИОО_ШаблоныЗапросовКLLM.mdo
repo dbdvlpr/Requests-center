@@ -149,6 +149,57 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="51da5bd9-f95e-4a52-8764-8d059bc8c7f3">
+    <name>ФорматОтветаJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формат ответа JSON</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bb27ae84-a5cf-4dd4-aeb8-17e1a95b0e26">
+    <name>Провайдер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Провайдер по умолчанию</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ПровайдерыLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="01bcf5d1-07f4-4094-924c-236ed5c81a20">
+    <name>МодельПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель по умолчанию</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <tabularSections uuid="9bf48c32-71f0-487d-b061-aef238bdaedb">
     <producedTypes>
       <objectType typeId="78eef1ec-904b-4ea0-9aca-aa5e9231a9b0" valueTypeId="12342f43-77c2-4b54-9d23-b62424c37ae5"/>

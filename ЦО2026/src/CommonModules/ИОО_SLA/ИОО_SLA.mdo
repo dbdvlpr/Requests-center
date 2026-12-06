@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="800ab93e-8316-49c6-b27a-b60908167d08">
+  <name>ИОО_SLA</name>
+  <synonym>
+    <key>ru</key>
+    <value>SLA обращений (ИОО)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

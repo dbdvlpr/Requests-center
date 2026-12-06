@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10ce4f0b-92bc-42af-ac4f-323ce467fac3">
+  <producedTypes>
+    <objectType typeId="6e4693b2-2414-4645-93bb-e0e93c119a63" valueTypeId="1ec29c5c-1c92-4c19-bfd6-374d4814c0f9"/>
+    <refType typeId="da8250c4-dd98-4d08-9a16-1b3b8696bd7f" valueTypeId="447effbb-01b2-4e5b-aa1a-6fbb1f301ae8"/>
+    <selectionType typeId="6b541c25-3d15-4ca7-968b-35e958a757fb" valueTypeId="83b8bf3a-0da1-453b-973e-69b0a97f9cbd"/>
+    <listType typeId="46c11440-4840-4bb3-8456-85f05bb89c08" valueTypeId="d80478ef-ac19-465c-bc7c-8ccd699bca32"/>
+    <managerType typeId="9a9c247c-cdce-4275-9357-a68aa2a909fa" valueTypeId="081d0097-25c8-44ae-835a-6d6c2ea37e58"/>
+  </producedTypes>
+  <name>ИОО_СхемыКлассификации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Схемы классификации обращений (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Схема классификации</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Схемы классификации</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="674ed7e0-36de-4b48-a119-89564cafb63a">
+    <name>КатегорияПоУмолчанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория по умолчанию</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_КатегорииОбращений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="62f9678d-3db3-4680-adde-fee1e08b3e9c">
+    <name>Шаблон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон запроса</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ШаблоныЗапросовКLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f86b3666-cfca-4281-957a-44782f334a21">
+    <name>СхемаОтветаJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема ответа JSON</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f696d062-2e8f-405d-900a-ff49ff23119c">
+    <name>ПравилоПриоритета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правило приоритета</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ПравилаПриоритета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6c241acc-8c03-4d93-bd30-ed0145730dc2">
+    <name>ПравилоНазначения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правило назначения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_ПравилаНазначения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="86f74bb7-899d-4bfb-8a5b-9178a600cd95">
+    <name>ИспользоватьRAG</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать RAG</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fa7a3245-8a73-41a6-a456-c390ba5f3b82">
+    <name>БазаЗнанийRAG</name>
+    <synonym>
+      <key>ru</key>
+      <value>База знаний RAG</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИОО_БазыЗнанийRAG</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a36b0355-256a-4a73-bbbc-bfde0244560f">
+    <name>Активна</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активна</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="236abaaf-d515-411c-8c4b-b615e3310fa2">
+    <name>ПорогУверенности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порог уверенности для уточнения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="6c90f421-d751-46bc-88f3-5f7c1b757562">
+    <producedTypes>
+      <objectType typeId="b893257a-40ed-4767-802e-403eec2f61bf" valueTypeId="a5aa1494-5028-4e8b-8801-a9fc27eb78b4"/>
+      <rowType typeId="36618ac9-d6bd-457f-82b0-471bb849d36d" valueTypeId="9764f668-8184-4d50-8fcc-bf8a1441236e"/>
+    </producedTypes>
+    <name>Поля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поля схемы</value>
+    </synonym>
+    <attributes uuid="ce0c73a2-d708-4587-aba9-bf35097d2e30">
+      <name>Имя</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя поля</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="d2c9639e-7221-4cab-bb3d-e94691692aac">
+      <name>Тип</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тип поля</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ИОО_ТипыПолейСхемы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="09e5b2ed-8873-41d6-9957-3c91d6d92bc8">
+      <name>ДопустимыеЗначения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Допустимые значения</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>500</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="bc501ff4-a88c-4aaa-9e97-8be9be7e4390">
+      <name>Обязательное</name>
+      <synonym>
+        <key>ru</key>
+        <value>Обязательное</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9f7ff7f3-2b02-4e74-ae0c-05d275d17574">
+      <name>Порядок</name>
+      <synonym>
+        <key>ru</key>
+        <value>Порядок</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e0815473-9c42-4cd9-8781-b00af771a86c">
+      <name>Назначение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Назначение поля</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ИОО_НазначенияПолейСхемы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

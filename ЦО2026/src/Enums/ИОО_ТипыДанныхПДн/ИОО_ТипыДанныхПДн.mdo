@@ -8,7 +8,7 @@
   <name>ИОО_ТипыДанныхПДн</name>
   <synonym>
     <key>ru</key>
-    <value>Типы данных ПДн</value>
+    <value>Типы данных ПДн (ИОО)</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

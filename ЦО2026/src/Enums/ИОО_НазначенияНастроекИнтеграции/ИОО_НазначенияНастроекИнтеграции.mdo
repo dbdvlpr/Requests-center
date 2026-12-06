@@ -8,7 +8,7 @@
   <name>ИОО_НазначенияНастроекИнтеграции</name>
   <synonym>
     <key>ru</key>
-    <value>Назначения настроек интеграции</value>
+    <value>Назначения настроек интеграции (ИОО)</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

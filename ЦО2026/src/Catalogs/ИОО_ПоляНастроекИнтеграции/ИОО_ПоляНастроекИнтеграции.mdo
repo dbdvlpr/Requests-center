@@ -10,7 +10,7 @@
   <name>ИОО_ПоляНастроекИнтеграции</name>
   <synonym>
     <key>ru</key>
-    <value>Поля настроек интеграции</value>
+    <value>Поля настроек интеграции (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>

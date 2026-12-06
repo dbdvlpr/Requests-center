@@ -10,7 +10,7 @@
   <name>ИОО_ПравилаОбезличивания</name>
   <synonym>
     <key>ru</key>
-    <value>Правила обезличивания</value>
+    <value>Правила обезличивания (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>

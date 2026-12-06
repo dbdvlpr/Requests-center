@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="caba35c1-45f2-4528-91de-b8ae97b7804e">
+  <name>ИОО_РезультатыLLM</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результаты вызова LLM (ИОО)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

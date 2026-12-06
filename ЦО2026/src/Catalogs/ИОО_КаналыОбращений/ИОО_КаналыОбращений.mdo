@@ -52,6 +52,13 @@
         <value>web</value>
       </code>
     </items>
+    <items id="1bb77e87-f096-4d80-8d5d-a21d6e5ef3b3">
+      <name>РучнойВвод</name>
+      <description>Ручной ввод</description>
+      <code xsi:type="core:StringValue">
+        <value>handmade</value>
+      </code>
+    </items>
   </predefined>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85cbe54f-aec9-471b-bd6f-3287dc339fea">
+  <producedTypes>
+    <refType typeId="417bf366-162f-49af-a94d-1f778cb0c8a1" valueTypeId="2c3878c4-c91a-4878-b17f-0d64b29e0211"/>
+    <listType typeId="026fb03f-521b-42e8-a968-771b9948ab85" valueTypeId="558cd00c-0562-4cbb-a22d-3b0086d26222"/>
+    <managerType typeId="3d0ecddf-e4aa-449f-b4fb-3935df94243b" valueTypeId="55fd80e0-93e4-4034-9eac-f299a3b90665"/>
+  </producedTypes>
+  <name>ИОО_РежимыРаботыАссистента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Режимы работы ассистента (ИОО)</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="255be67d-6a54-4d89-a545-86c66cbc9704">
+    <name>FewShot</name>
+    <synonym>
+      <key>ru</key>
+      <value>Few-shot (примеры)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7e004e9f-624a-4707-9dba-275896911967">
+    <name>RAG</name>
+    <synonym>
+      <key>ru</key>
+      <value>RAG (по базе знаний)</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

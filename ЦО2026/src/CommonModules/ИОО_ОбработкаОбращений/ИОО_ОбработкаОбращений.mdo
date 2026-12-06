@@ -3,7 +3,7 @@
   <name>ИОО_ОбработкаОбращений</name>
   <synonym>
     <key>ru</key>
-    <value>ИОО обработка обращений</value>
+    <value>Обработка обращений (ИОО)</value>
   </synonym>
   <server>true</server>
   <externalConnection>true</externalConnection>

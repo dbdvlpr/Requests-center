@@ -10,7 +10,7 @@
   <name>ИОО_СтатусыВерификации</name>
   <synonym>
     <key>ru</key>
-    <value>Статусы верификации</value>
+    <value>Статусы верификации (ИОО)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
@@ -50,6 +50,13 @@
       <description>Исправлено</description>
       <code xsi:type="core:StringValue">
         <value>corrected</value>
+      </code>
+    </items>
+    <items id="7476d4d6-7290-4c26-b075-a58d2103ee2b">
+      <name>Отклонено</name>
+      <description>Отклонено</description>
+      <code xsi:type="core:StringValue">
+        <value>denied</value>
       </code>
     </items>
   </predefined>

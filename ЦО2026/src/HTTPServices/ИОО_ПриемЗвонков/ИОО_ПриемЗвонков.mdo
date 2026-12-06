@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85e4ad5b-c910-4dee-befd-c44c36807db2">
+  <name>ИОО_ПриемЗвонков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Прием звонков (ИОО)</value>
+  </synonym>
+  <rootURL>calls</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="9de2ff96-2d38-494b-ac20-d55d3d40d12e">
+    <name>ПринятьЗвонок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принять звонок</value>
+    </synonym>
+    <template>/call</template>
+    <methods uuid="da27a2d5-27aa-48e1-8631-0ee919f2a8e3">
+      <name>POST</name>
+      <synonym>
+        <key>ru</key>
+        <value>POST</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>ПринятьЗвонок</handler>
+    </methods>
+    <methods uuid="a7950c74-d059-441a-9c65-ba88e3e6fe6d">
+      <name>Опции</name>
+      <synonym>
+        <key>ru</key>
+        <value>Опции</value>
+      </synonym>
+      <httpMethod>OPTIONS</httpMethod>
+      <handler>Опции</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

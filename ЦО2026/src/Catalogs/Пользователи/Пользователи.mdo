@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="90ae8cbe-cf8a-4c52-b20b-82dadf1dac0b">
+  <producedTypes>
+    <objectType typeId="3c283bf2-63b8-4994-b3a3-dd6c44b6ecc5" valueTypeId="df87e72c-cf2e-4077-9e5a-551929b60abd"/>
+    <refType typeId="ef95a51e-dfcc-470f-83c5-b281023664a1" valueTypeId="d6aa318b-5b34-4707-a808-dcb3a98ee808"/>
+    <selectionType typeId="b7982f28-d001-49f4-81ae-73945586f542" valueTypeId="f2d578cb-a7e8-456f-ba9c-26620cf7fdda"/>
+    <listType typeId="ad52e011-cc34-4a14-bdea-6039ce0a1b38" valueTypeId="cf5e6215-53c7-4128-b290-bc4a3db4883e"/>
+    <managerType typeId="ebd08465-422b-4695-8b87-2e8ffb956518" valueTypeId="8899eb80-6bef-4fbb-95dc-6540f4bdde56"/>
+  </producedTypes>
+  <name>Пользователи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пользователи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Пользователь</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Пользователи</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

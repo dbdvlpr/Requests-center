@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d620e9b2-5d19-44fb-9232-1e0943e8fb84">
+  <name>ИОО_RAG</name>
+  <synonym>
+    <key>ru</key>
+    <value>RAG-ассистент (ИОО)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

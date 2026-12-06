@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cea143f1-070d-4735-ac2e-bae78713ef1c">
+  <producedTypes>
+    <refType typeId="25e93e36-9e26-432f-940b-d36249bc8c2c" valueTypeId="3fdb79d9-85f0-486a-9b4c-aafa2fac4d1c"/>
+    <listType typeId="c5ed4c4f-d95a-4e7b-af30-db910e83e7b7" valueTypeId="cd87627f-4725-45c9-abb6-cbde1eaba0d1"/>
+    <managerType typeId="b8dfcea8-003f-4e8c-b6c2-69efe1a92032" valueTypeId="69b72c8e-7fef-4e01-82c9-0baad9b82474"/>
+  </producedTypes>
+  <name>ИОО_НаправленияЗвонков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Направления звонков (ИОО)</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="282f10b5-c542-40d6-97b8-d121decc8973">
+    <name>Входящий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Входящий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="541026ae-d8c6-41c5-8e46-95e2cdd4ebde">
+    <name>Исходящий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходящий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5cb85e22-fbc7-4e81-b37a-286a52ce967f">
+    <name>Пропущенный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пропущенный</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

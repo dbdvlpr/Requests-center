@@ -6,7 +6,7 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
-      <command>InformationRegister.ИсправленияКлассификации.StandardCommand.OpenList</command>
+      <command>InformationRegister.ИОО_ИсправленияКлассификации.StandardCommand.OpenList</command>
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
@@ -37,7 +37,7 @@
       <commands>Catalog.ИОО_КаналыОбращений.StandardCommand.OpenList</commands>
       <commands>Catalog.ИОО_КатегорииОбращений.StandardCommand.OpenList</commands>
       <commands>InformationRegister.ИОО_ЖурналВызововИИ.StandardCommand.OpenList</commands>
-      <commands>InformationRegister.ИсправленияКлассификации.StandardCommand.OpenList</commands>
+      <commands>InformationRegister.ИОО_ИсправленияКлассификации.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>NavigationPanelSeeAlso</group>

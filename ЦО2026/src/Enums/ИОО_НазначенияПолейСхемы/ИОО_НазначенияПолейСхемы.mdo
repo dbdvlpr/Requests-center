@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b54311ab-3513-438b-9417-4be0a92c3a8b">
+  <producedTypes>
+    <refType typeId="21104b7e-f610-4d26-9577-00cb2ee84dbd" valueTypeId="b697746b-0d3a-4bd8-bbb1-63364494db15"/>
+    <listType typeId="9c628a6b-ea88-4d37-8cd6-ff0227349a10" valueTypeId="45190755-1fea-4f2b-9a14-a5d83b76684d"/>
+    <managerType typeId="31598814-4e75-44fe-a357-da2c974f6323" valueTypeId="91ba28fd-b547-4cb9-8a78-abef78efc7ba"/>
+  </producedTypes>
+  <name>ИОО_НазначенияПолейСхемы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Назначения полей схемы (ИОО)</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2f5be1c7-73e8-4922-a8d4-0543677ce01f">
+    <name>Категория</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1179ca51-009f-4469-abb6-7318e458f2df">
+    <name>Срочность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срочность</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="298d5c97-ce8b-40d3-96e1-59737defab00">
+    <name>Тональность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тональность</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9cdb9a0d-1e17-493e-b815-611ff86c9908">
+    <name>Пояснение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пояснение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="76b364a2-4b28-4a4d-832d-2b3fa1e7e6fd">
+    <name>КлючевыеСлова</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключевые слова</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7684d520-5402-47e5-a196-621f1a4b1927">
+    <name>Уверенность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уверенность</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9a81e47e-82e2-4d7b-8161-0a00c6a7991d">
+  <name>ИОО_СхемыКлассификации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Схемы классификации (ИОО)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>
