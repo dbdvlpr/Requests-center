@@ -277,6 +277,42 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="d0e4c75d-ccef-4efb-b0fd-e8a7f7037200">
+    <name>ПутьЭмбеддингов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Путь эмбеддингов</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f97ec4a8-0487-49ae-b912-beb12a5ca6d6">
+    <name>ПолеВектораВОтвете</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поле вектора в ответе</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="4c21a60d-0be4-4c11-bda4-df0d2b63ddd2">
     <name>ФормаСписка</name>
     <synonym>

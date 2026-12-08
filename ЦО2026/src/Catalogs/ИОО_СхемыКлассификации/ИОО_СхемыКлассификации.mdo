@@ -36,6 +36,7 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИОО_СхемыКлассификации.Form.ФормаЭлемента</defaultObjectForm>
   <attributes uuid="674ed7e0-36de-4b48-a119-89564cafb63a">
     <name>КатегорияПоУмолчанию</name>
     <synonym>
@@ -282,4 +283,11 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
+  <forms uuid="ac70ff34-6d5d-4196-9a52-5e39a9c44a85">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема классификации</value>
+    </synonym>
+  </forms>
 </mdclass:Catalog>

@@ -109,6 +109,40 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
+  <resources uuid="ab1c1430-0da7-4867-9c52-6f15d4903413">
+    <name>МодельЭмбеддинга</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель эмбеддинга</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="0652bc19-de36-4c28-9c2e-a86e52b57feb">
+    <name>ДатаИндексации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата индексации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
   <attributes uuid="ea80ddf0-926f-481e-9d49-6ee0def571fa">
     <name>ЭталонныйПример</name>
     <synonym>

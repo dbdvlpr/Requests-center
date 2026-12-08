@@ -1,8 +1,4 @@
 {
   "version": 1,
-  "settings": {
-    "bsl-ql-hub": {
-      "enabled": true
-    }
-  }
+  "settings": {}
 }

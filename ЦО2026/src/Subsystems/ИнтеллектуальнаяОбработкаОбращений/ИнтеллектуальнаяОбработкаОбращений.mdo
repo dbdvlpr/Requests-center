@@ -102,5 +102,6 @@
   <content>Catalog.Сотрудники</content>
   <content>Catalog.ДоговорыКонтрагентов</content>
   <content>Report.ИОО_ПоказателиОбращений</content>
+  <content>ScheduledJob.ИОО_ДоиндексацияБазЗнаний</content>
   <subsystems>РаботаСОбращениями</subsystems>
 </mdclass:Subsystem>
