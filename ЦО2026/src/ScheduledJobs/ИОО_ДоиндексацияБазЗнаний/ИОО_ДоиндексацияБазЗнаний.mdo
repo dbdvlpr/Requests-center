@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="57706107-ea3d-4b62-b73a-c66b977d6e11">
+  <name>ИОО_ДоиндексацияБазЗнаний</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доиндексация баз знаний RAG (ИОО)</value>
+  </synonym>
+  <methodName>CommonModule.ИОО_RAG.ДоиндексироватьАктивныеБазы</methodName>
+  <use>true</use>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>
