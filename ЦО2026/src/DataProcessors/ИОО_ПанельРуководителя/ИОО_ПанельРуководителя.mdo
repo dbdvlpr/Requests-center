@@ -26,4 +26,7 @@
       <value>Макет панели</value>
     </synonym>
   </templates>
+  <templates uuid="91a3cc35-727d-485a-a511-a668da589182">
+    <name>МакетПульса</name>
+  </templates>
 </mdclass:DataProcessor>
