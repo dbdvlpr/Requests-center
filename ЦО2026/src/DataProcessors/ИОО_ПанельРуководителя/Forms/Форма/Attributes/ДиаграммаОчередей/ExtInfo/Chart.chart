@@ -16,7 +16,7 @@
   </realExSeriesData>
   <isPointsDesign>true</isPointsDesign>
   <curSeries>-1</curSeries>
-  <chartType>Column3D</chartType>
+  <chartType>Bar</chartType>
   <labelsDelimiter>, </labelsDelimiter>
   <labelsLocation>Auto</labelsLocation>
   <labelsColor xsi:type="core:ColorRef">
@@ -88,6 +88,7 @@
   <dtHorLines>true</dtHorLines>
   <dtHAlign>Right</dtHAlign>
   <dtKeys>true</dtKeys>
+  <paletteKind>Soft</paletteKind>
   <surfaceColor xsi:type="core:ColorDef">
     <red>169</red>
   </surfaceColor>
@@ -197,7 +198,7 @@
     <labelOrientation>Auto</labelOrientation>
   </seriesScale>
   <colorPaletteDescription>
-    <colorPalette>Auto</colorPalette>
+    <colorPalette>Soft</colorPalette>
   </colorPaletteDescription>
   <referenceBandsColorPaletteDescription>
     <colorPalette>Auto</colorPalette>
@@ -206,6 +207,7 @@
   <pointsReferenceLines/>
   <valuesReferenceBands/>
   <pointsReferenceBands/>
+  <legendPlacement>None</legendPlacement>
   <additionalValuesScale>
     <titleArea>
       <location>Auto</location>

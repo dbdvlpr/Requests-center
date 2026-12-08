@@ -206,6 +206,7 @@
   <pointsReferenceLines/>
   <valuesReferenceBands/>
   <pointsReferenceBands/>
+  <legendPlacement>None</legendPlacement>
   <additionalValuesScale>
     <titleArea>
       <location>Auto</location>
