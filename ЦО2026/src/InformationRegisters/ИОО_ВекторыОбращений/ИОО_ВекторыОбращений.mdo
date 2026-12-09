@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e661a178-6e81-49c5-95c2-34d98a9fccb8">
+  <producedTypes>
+    <selectionType typeId="22dab625-1e99-4170-ad0c-90f728df7a2c" valueTypeId="2626ca31-665c-4225-a09f-15bf0679f7d5"/>
+    <listType typeId="6863219a-eb53-4545-a880-b05997e6f34f" valueTypeId="acfa85b3-42fe-493c-b23c-88a70e91cd4b"/>
+    <managerType typeId="21e11b30-3576-409e-bb65-e92d8bc1a442" valueTypeId="a2241bae-ea0c-460e-87ff-c518bdc9918d"/>
+    <recordSetType typeId="cf0eaee1-a644-4052-8968-d8d4461ea406" valueTypeId="fcd33a03-4406-48a0-a9bb-89afaa333553"/>
+    <recordKeyType typeId="c4999a60-bd87-4cb4-937f-74091f9b787f" valueTypeId="d6d76dee-77b4-469e-bad8-e8921ebaf4d9"/>
+    <recordType typeId="d4db8af3-f2c8-4588-b43d-5694f3e58dc7" valueTypeId="97b9d21f-80fe-404c-b29e-0d318b9d5f28"/>
+    <recordManagerType typeId="de790d37-f176-41bb-a7a5-6846bda4e752" valueTypeId="1d1eb264-f338-4bc2-8a89-a5453477c1cf"/>
+  </producedTypes>
+  <name>ИОО_ВекторыОбращений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Векторы обращений (ИОО)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Вектор обращения</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Векторы обращений</value>
+  </listPresentation>
+  <resources uuid="bc475c46-7eec-4b45-89f1-f30ac1dab345">
+    <name>Вектор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вектор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e45a9f43-475b-4ccc-8323-f05ef3bbb23e">
+    <name>Норма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Норма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>6</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="45af22ec-003c-4a80-8acf-2ec98079323e">
+    <name>МодельЭмбеддинга</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель эмбеддинга</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ff9f8bbd-4097-49ca-845a-e1deef646a34">
+    <name>ХэшТекста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хэш текста</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="4f416b27-64ef-4a2e-ad59-4f4154c2040c">
+    <name>ДатаИндексации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата индексации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="659e3953-4eae-492a-b2f2-5f5fa86850e6">
+    <name>Обращение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обращение</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ИОО_Обращение</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

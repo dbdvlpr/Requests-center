@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4388326d-df9b-4ac8-928d-21e67e865f4c">
+  <producedTypes>
+    <managerType typeId="d1cbf046-800a-44d5-a6a9-e5a6854fd985" valueTypeId="9e6ce29b-7893-4421-b518-967987b8ff8e"/>
+    <valueManagerType typeId="bb761ab6-4bc7-4488-95e5-529ff2a0213f" valueTypeId="f0a72ed9-4105-4244-8688-43a1e9608397"/>
+    <valueKeyType typeId="73f2ee7e-4b03-42a8-92f5-8ac8ee4c39f4" valueTypeId="6dbdfd79-7d92-420c-a243-d994ac514caf"/>
+  </producedTypes>
+  <name>ИОО_ПоискДублейВключен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поиск дублей обращений включён</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

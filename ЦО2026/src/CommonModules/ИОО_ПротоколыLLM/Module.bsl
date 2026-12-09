@@ -179,6 +179,10 @@
 		Карта.Адрес       = "https://gigachat.devices.sberbank.ru/api/v1/embeddings";
 		Карта.ПутьЗапроса = "/api/v1/embeddings";
 		Карта.Модель      = "Embeddings";
+	ИначеЕсли Формат = "openai" Тогда
+		// Остальные значения совпадают со значениями по умолчанию:
+		// путь /v1/embeddings, тело {model, input}, вектор data[0].embedding.
+		Карта.Модель = "text-embedding-3-small";
 	ИначеЕсли Формат = "custom" Тогда
 		Карта.ПутьЗапроса = "/embedding";
 		Карта.Схема       = "";

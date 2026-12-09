@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="744b561f-a7e8-4762-9c25-915d1801ef1f">
+  <producedTypes>
+    <managerType typeId="04cf0bc8-62e0-4539-a99d-bccacdcae1bc" valueTypeId="76759754-6543-41dc-b811-21856a66f96e"/>
+    <valueManagerType typeId="94637502-4fc3-41d8-9393-918863318b71" valueTypeId="106328e9-aa50-468e-a446-020347dbdcc4"/>
+    <valueKeyType typeId="8180c3ad-f3d6-4555-93b3-1ac20c56cd21" valueTypeId="c4c9c4c1-b67b-4772-844f-c8c8be100919"/>
+  </producedTypes>
+  <name>ИОО_ПорогВозможногоДубля</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порог возможного дубля</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <scale>2</scale>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

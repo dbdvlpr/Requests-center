@@ -54,4 +54,11 @@
       <value>Диалог с ассистентом</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="c7777741-f78c-4e76-bdd0-24c2c0d4ceec">
+    <name>Эмбеддинги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Эмбеддинги</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

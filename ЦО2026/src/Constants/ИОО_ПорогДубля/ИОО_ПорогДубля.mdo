@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11831f3d-452e-4212-8113-a3203df4432f">
+  <producedTypes>
+    <managerType typeId="62dd206a-891c-4b91-88ba-471c671f98c1" valueTypeId="fb870762-9c79-4431-b353-741b60a9d243"/>
+    <valueManagerType typeId="1b59fc10-d890-4d90-a2da-54b6137aac9a" valueTypeId="eade01c1-7ac1-4c2d-a2c1-2b79f1a8e024"/>
+    <valueKeyType typeId="fc61ec7c-511d-4449-8fdb-35624fa86b57" valueTypeId="659955ee-b208-4997-981e-60cd4399eafc"/>
+  </producedTypes>
+  <name>ИОО_ПорогДубля</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порог дубля</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <scale>2</scale>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

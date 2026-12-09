@@ -39,7 +39,6 @@
   <content>DataProcessor.ИОО_НачальнаяСтраница</content>
   <content>DataProcessor.ИОО_НастройкаАссистентовИИ</content>
   <content>DataProcessor.ИОО_РабочееМестоОператора</content>
-  <content>DataProcessor.ИОО_КонструкторНастроекИИ</content>
   <content>HTTPService.ИОО_ПриемЗвонков</content>
   <content>HTTPService.ИОО_ПриемОбращений</content>
   <content>Role.ИОО_ПриемОбращенийПоHTTP</content>

@@ -73,14 +73,19 @@
   <commonModules>CommonModule.ИОО_СхемыКлассификации</commonModules>
   <commonModules>CommonModule.ИОО_ТранспортHTTP</commonModules>
   <commonModules>CommonModule.ИОО_РаботаСЗвонками</commonModules>
+  <commonModules>CommonModule.ИОО_ПоискДублейОбращений</commonModules>
   <httpServices>HTTPService.ИОО_ПриемОбращений</httpServices>
   <httpServices>HTTPService.ИОО_ПриемЗвонков</httpServices>
   <scheduledJobs>ScheduledJob.ИОО_ПолучениеПочты</scheduledJobs>
   <scheduledJobs>ScheduledJob.ИОО_ЭскалацияОбращений</scheduledJobs>
   <scheduledJobs>ScheduledJob.ИОО_ДоиндексацияБазЗнаний</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ИОО_ДоиндексацияВекторовОбращений</scheduledJobs>
   <constants>Constant.ИОО_АктивныйПрофильLLM</constants>
   <constants>Constant.ИОО_НазваниеКомпании</constants>
   <constants>Constant.ИОО_ПорогВысокогоПриоритета</constants>
+  <constants>Constant.ИОО_ПоискДублейВключен</constants>
+  <constants>Constant.ИОО_ПорогДубля</constants>
+  <constants>Constant.ИОО_ПорогВозможногоДубля</constants>
   <catalogs>Catalog.Организации</catalogs>
   <catalogs>Catalog.ВидыКонтактнойИнформации</catalogs>
   <catalogs>Catalog.Пользователи</catalogs>
@@ -136,7 +141,6 @@
   <dataProcessors>DataProcessor.ИОО_НачальнаяСтраница</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_ПанельРуководителя</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_НастройкиПодключения</dataProcessors>
-  <dataProcessors>DataProcessor.ИОО_КонструкторНастроекИИ</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_РабочееМестоОператора</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_НастройкаАссистентовИИ</dataProcessors>
   <informationRegisters>InformationRegister.ИОО_ЖурналВызововИИ</informationRegisters>
@@ -148,4 +152,5 @@
   <informationRegisters>InformationRegister.ИОО_ЦеныИОстаткиНоменклатуры</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_ПулСообщенийИИ</informationRegisters>
   <informationRegisters>InformationRegister.ИОО_РезультатыИИ</informationRegisters>
+  <informationRegisters>InformationRegister.ИОО_ВекторыОбращений</informationRegisters>
 </mdclass:Configuration>

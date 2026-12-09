@@ -10,7 +10,15 @@
     <value>ИОО показатели обращений</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ИОО_ПоказателиОбращений.Form.ФормаОтчета</defaultForm>
   <mainDataCompositionSchema>Report.ИОО_ПоказателиОбращений.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="a105800b-698b-475d-8d01-240bb484e9ab">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показатели обращений</value>
+    </synonym>
+  </forms>
   <templates uuid="c2e3e41d-9533-4686-baea-4463881eaa2b">
     <name>ОсновнаяСхемаКомпоновкиДанных</name>
     <synonym>
