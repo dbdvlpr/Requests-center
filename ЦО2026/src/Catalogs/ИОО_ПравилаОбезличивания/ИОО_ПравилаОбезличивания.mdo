@@ -32,6 +32,7 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИОО_ПравилаОбезличивания.Form.ФормаЭлемента</defaultObjectForm>
   <attributes uuid="a8e6976f-1ea4-4116-ac4c-f35714cef4cf">
     <name>Образец</name>
     <synonym>
@@ -44,6 +45,7 @@
         <length>1024</length>
       </stringQualifiers>
     </type>
+    <multiLine>true</multiLine>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -131,4 +133,11 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="1d3ca748-b334-4416-97d3-5f69c02d6f95">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правило обезличивания</value>
+    </synonym>
+  </forms>
 </mdclass:Catalog>

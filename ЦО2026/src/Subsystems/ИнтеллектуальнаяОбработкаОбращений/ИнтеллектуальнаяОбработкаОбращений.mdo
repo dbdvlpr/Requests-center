@@ -34,7 +34,6 @@
   <content>Catalog.ИОО_СпособыОтвета</content>
   <content>Catalog.ИОО_ПриоритетыКонтрагентов</content>
   <content>Document.ИОО_Обращение</content>
-  <content>DataProcessor.ИОО_НастройкиПодключения</content>
   <content>DataProcessor.ИОО_ПанельРуководителя</content>
   <content>DataProcessor.ИОО_НачальнаяСтраница</content>
   <content>DataProcessor.ИОО_НастройкаАссистентовИИ</content>

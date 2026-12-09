@@ -36,6 +36,7 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИОО_ПравилаПриоритета.Form.ФормаЭлемента</defaultObjectForm>
   <attributes uuid="20420194-cc12-4e0d-a57f-ebef521faab7">
     <name>МаксимальныйПриоритет</name>
     <synonym>
@@ -227,4 +228,11 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
+  <forms uuid="96e7f39b-c3fd-4d51-8079-cae48d5df81b">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правило расчета приоритета</value>
+    </synonym>
+  </forms>
 </mdclass:Catalog>

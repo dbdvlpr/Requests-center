@@ -19,6 +19,14 @@
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
   <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Пример запроса к LLM</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Примеры запросов к LLM</value>
+  </listPresentation>
   <levelCount>2</levelCount>
   <foldersOnTop>true</foldersOnTop>
   <codeLength>9</codeLength>
@@ -31,6 +39,7 @@
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
   <defaultObjectForm>Catalog.ИОО_ПримерыЗапросовКLLM.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ИОО_ПримерыЗапросовКLLM.Form.ФормаСписка</defaultListForm>
   <attributes uuid="1824de84-c917-4d2b-9893-a714e09178f5">
     <name>Шаблон</name>
     <synonym>
@@ -56,6 +65,8 @@
       <types>String</types>
       <stringQualifiers/>
     </type>
+    <multiLine>true</multiLine>
+    <extendedEdit>true</extendedEdit>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:StringValue"/>
@@ -72,6 +83,8 @@
       <types>String</types>
       <stringQualifiers/>
     </type>
+    <multiLine>true</multiLine>
+    <extendedEdit>true</extendedEdit>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:StringValue"/>
@@ -137,5 +150,12 @@
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="be433619-426d-4408-a1ca-128fecdfeb1d">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Примеры запросов к LLM</value>
+    </synonym>
   </forms>
 </mdclass:Catalog>

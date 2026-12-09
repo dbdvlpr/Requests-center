@@ -363,6 +363,7 @@
         <length>500</length>
       </stringQualifiers>
     </type>
+    <multiLine>true</multiLine>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:StringValue"/>
@@ -682,6 +683,7 @@
         <types>String</types>
         <stringQualifiers/>
       </type>
+      <multiLine>true</multiLine>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -712,6 +714,7 @@
         <types>String</types>
         <stringQualifiers/>
       </type>
+      <multiLine>true</multiLine>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>

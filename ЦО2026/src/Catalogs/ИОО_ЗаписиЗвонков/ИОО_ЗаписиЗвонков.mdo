@@ -36,6 +36,8 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИОО_ЗаписиЗвонков.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ИОО_ЗаписиЗвонков.Form.ФормаСписка</defaultListForm>
   <attributes uuid="ac2ef065-4c86-4054-9ca9-383855524634">
     <name>Обращение</name>
     <synonym>
@@ -146,9 +148,7 @@
     </synonym>
     <type>
       <types>String</types>
-      <stringQualifiers>
-        <length>100</length>
-      </stringQualifiers>
+      <stringQualifiers/>
     </type>
     <multiLine>true</multiLine>
     <minValue xsi:type="core:UndefinedValue"/>
@@ -190,4 +190,18 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="622910a0-8a2e-4498-b89e-201f195df883">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запись звонка</value>
+    </synonym>
+  </forms>
+  <forms uuid="d7955e8c-ba9f-4da9-9d9d-2d938bcb1d21">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Записи звонков</value>
+    </synonym>
+  </forms>
 </mdclass:Catalog>

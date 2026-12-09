@@ -33,9 +33,9 @@
   <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
   <modalityUseMode>DontUse</modalityUseMode>
   <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
-  <interfaceCompatibilityMode>TaxiEnableVersion8_5</interfaceCompatibilityMode>
+  <interfaceCompatibilityMode>Version8_5</interfaceCompatibilityMode>
   <version85InterfaceMigrationMode>Use</version85InterfaceMigrationMode>
-  <compatibilityMode>8.3.25</compatibilityMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
   <languages uuid="3bcfe8d9-bbff-4be1-937d-84195406c040">
     <name>Русский</name>
     <synonym>
@@ -140,7 +140,6 @@
   <reports>Report.ИОО_ПоказателиОбращений</reports>
   <dataProcessors>DataProcessor.ИОО_НачальнаяСтраница</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_ПанельРуководителя</dataProcessors>
-  <dataProcessors>DataProcessor.ИОО_НастройкиПодключения</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_РабочееМестоОператора</dataProcessors>
   <dataProcessors>DataProcessor.ИОО_НастройкаАссистентовИИ</dataProcessors>
   <informationRegisters>InformationRegister.ИОО_ЖурналВызововИИ</informationRegisters>

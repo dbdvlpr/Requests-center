@@ -28,6 +28,8 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИОО_ПоляЗапросаLLM.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ИОО_ПоляЗапросаLLM.Form.ФормаСписка</defaultListForm>
   <attributes uuid="b0d91878-1d5d-4a3a-b2a9-99fca6442323">
     <name>ПутьКДанным</name>
     <synonym>
@@ -47,10 +49,10 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="0e8a46c1-2ff9-4940-b56e-593b15511760">
-    <name>ПредставлениеВПромпте</name>
+    <name>ПредставлениеВЗапросе</name>
     <synonym>
       <key>ru</key>
-      <value>Представление в промпте</value>
+      <value>Представление в запросе</value>
     </synonym>
     <type>
       <types>String</types>
@@ -175,4 +177,22 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="bdf97588-fcbd-41e6-b6a1-7f70453bbcf3">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="81872b78-4b94-4690-8b68-3738925fc8eb">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
 </mdclass:Catalog>

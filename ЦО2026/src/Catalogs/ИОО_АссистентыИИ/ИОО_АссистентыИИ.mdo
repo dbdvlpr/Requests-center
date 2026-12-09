@@ -36,6 +36,7 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИОО_АссистентыИИ.Form.ФормаЭлемента</defaultObjectForm>
   <attributes uuid="cbb8c4fc-761e-40ff-993e-c2960596e639">
     <name>ПрофильLLM</name>
     <synonym>
@@ -126,4 +127,13 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="3ce8e329-9297-475b-a03b-b4f14fa3e118">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
 </mdclass:Catalog>

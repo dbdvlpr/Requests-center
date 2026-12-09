@@ -87,6 +87,7 @@
     <name>ПриСозданииНаСервере</name>
   </handlers>
   <windowOpeningMode>DontBlock</windowOpeningMode>
+  <windowViewMode>InMainWindow</windowViewMode>
   <saveWindowSettings>true</saveWindowSettings>
   <autoUrl>true</autoUrl>
   <group>Vertical</group>

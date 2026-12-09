@@ -269,6 +269,7 @@
             <key>ru</key>
             <value>Клиент</value>
           </title>
+          <horizontalStretch>false</horizontalStretch>
           <extendedTooltip>
             <name>ГруппаОсновнаяИнформацияШапкаЛевоРасширеннаяПодсказка</name>
             <id>127</id>
@@ -1266,6 +1267,10 @@
         <items xsi:type="form:FormField">
           <name>АдресОтвета</name>
           <id>215</id>
+          <title>
+            <key>ru</key>
+            <value>Адрес ответа</value>
+          </title>
           <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
