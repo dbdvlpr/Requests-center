@@ -1622,46 +1622,6 @@
                   <textSize>Normal</textSize>
                 </extInfo>
               </items>
-              <items xsi:type="form:FormField">
-                <name>ПолеПризнакНеоднозначности</name>
-                <id>704</id>
-                <title>
-                  <key>ru</key>
-                  <value>Признак</value>
-                </title>
-                <visible>true</visible>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
-                <dataPath xsi:type="form:DataPath">
-                  <segments>КарточкаПризнакНеоднозначности</segments>
-                </dataPath>
-                <extendedTooltip>
-                  <name>ПолеПризнакНеоднозначностиРасширеннаяПодсказка</name>
-                  <id>706</id>
-                  <type>Label</type>
-                  <autoMaxWidth>true</autoMaxWidth>
-                  <autoMaxHeight>true</autoMaxHeight>
-                  <extInfo xsi:type="form:LabelDecorationExtInfo">
-                    <horizontalAlign>Left</horizontalAlign>
-                  </extInfo>
-                </extendedTooltip>
-                <contextMenu>
-                  <name>ПолеПризнакНеоднозначностиКонтекстноеМеню</name>
-                  <id>705</id>
-                  <autoFill>true</autoFill>
-                </contextMenu>
-                <type>LabelField</type>
-                <editMode>Enter</editMode>
-                <showInHeader>true</showInHeader>
-                <headerHorizontalAlign>Left</headerHorizontalAlign>
-                <showInFooter>true</showInFooter>
-                <extInfo xsi:type="form:LabelFieldExtInfo">
-                  <autoMaxWidth>true</autoMaxWidth>
-                  <autoMaxHeight>true</autoMaxHeight>
-                </extInfo>
-              </items>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
