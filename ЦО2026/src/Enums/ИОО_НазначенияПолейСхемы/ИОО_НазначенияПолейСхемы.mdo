@@ -54,4 +54,18 @@
       <value>Уверенность</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="f7e85c87-08b2-4fcf-a405-1af83dcf395b">
+    <name>ПризнакОбращения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Признак обращения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5429dff4-97aa-4a9d-a166-4a87acf87e2a">
+    <name>ПричинаНеоднозначности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Причина неоднозначности</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

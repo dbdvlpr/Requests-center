@@ -88,6 +88,13 @@
       <name>ОжидаетОтветаКлиента</name>
       <description>Ожидает ответа клиента</description>
     </items>
+    <items id="384bfbac-2b4d-4bff-96a2-f01e75a3e504">
+      <name>Отклонено</name>
+      <description>Отклонено</description>
+      <code xsi:type="core:StringValue">
+        <value>Отклонено</value>
+      </code>
+    </items>
   </predefined>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>

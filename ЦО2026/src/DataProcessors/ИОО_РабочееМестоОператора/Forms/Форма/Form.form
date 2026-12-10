@@ -315,6 +315,36 @@
                 </picture>
                 <representationInContextMenu>Auto</representationInContextMenu>
               </items>
+              <items xsi:type="form:Button">
+                <name>КнопкаТребуетУточнения</name>
+                <id>714</id>
+                <title>
+                  <key>ru</key>
+                  <value>Требует уточнения</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <extendedTooltip>
+                  <name>ТребуетУточненияОбращенияРасширеннаяПодсказка</name>
+                  <id>715</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <commandName>Form.Command.ТребуетУточненияОбращения</commandName>
+                <buttonImportance>Normal</buttonImportance>
+                <representation>Auto</representation>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <placementArea>UserCmds</placementArea>
+                <representationInContextMenu>Auto</representationInContextMenu>
+              </items>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
@@ -1154,6 +1184,43 @@
             <autoMaxHeight>true</autoMaxHeight>
           </extInfo>
         </items>
+        <items xsi:type="form:FormField">
+          <name>ПолеСписокТребуетсяУточнение</name>
+          <id>711</id>
+          <title>
+            <key>ru</key>
+            <value>Требует уточнения</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>СписокОбращений.ТребуетсяУточнение</segments>
+          </dataPath>
+          <extendedTooltip>
+            <name>СписокОбращенийПолеСписокТребуетсяУточнениеРасширеннаяПодсказка</name>
+            <id>713</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>СписокОбращенийПолеСписокТребуетсяУточнениеКонтекстноеМеню</name>
+            <id>712</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>CheckBoxField</type>
+          <editMode>Auto</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
+        </items>
         <autoCommandBar>
           <name>СписокОбращенийКоманднаяПанель</name>
           <id>320</id>
@@ -1553,6 +1620,46 @@
                   <typeDomainEnabled>true</typeDomainEnabled>
                   <textEdit>true</textEdit>
                   <textSize>Normal</textSize>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormField">
+                <name>ПолеПризнакНеоднозначности</name>
+                <id>704</id>
+                <title>
+                  <key>ru</key>
+                  <value>Признак</value>
+                </title>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>КарточкаПризнакНеоднозначности</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ПолеПризнакНеоднозначностиРасширеннаяПодсказка</name>
+                  <id>706</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ПолеПризнакНеоднозначностиКонтекстноеМеню</name>
+                  <id>705</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
                 </extInfo>
               </items>
               <visible>true</visible>
@@ -2548,6 +2655,68 @@
           <placementArea>UserCmds</placementArea>
           <representationInContextMenu>Auto</representationInContextMenu>
         </items>
+        <items xsi:type="form:Button">
+          <name>КнопкаОтклонитьКакНецелевое</name>
+          <id>707</id>
+          <title>
+            <key>ru</key>
+            <value>Отклонить</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ОтклонитьКакНецелевоеРасширеннаяПодсказка</name>
+            <id>708</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualButton</type>
+          <commandName>Form.Command.ОтклонитьКакНецелевое</commandName>
+          <buttonImportance>Normal</buttonImportance>
+          <representation>Auto</representation>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <placementArea>UserCmds</placementArea>
+          <representationInContextMenu>Auto</representationInContextMenu>
+        </items>
+        <items xsi:type="form:Button">
+          <name>КнопкаПереклассифицировать</name>
+          <id>709</id>
+          <title>
+            <key>ru</key>
+            <value>Переклассифицировать</value>
+          </title>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>ПереклассифицироватьРасширеннаяПодсказка</name>
+            <id>710</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualButton</type>
+          <commandName>Form.Command.Переклассифицировать</commandName>
+          <buttonImportance>Normal</buttonImportance>
+          <representation>Auto</representation>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <placementArea>UserCmds</placementArea>
+          <representationInContextMenu>Auto</representationInContextMenu>
+        </items>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -3039,7 +3208,8 @@
 	О.Ответственный КАК Ответственный,
 	О.Категория КАК Категория,
 	О.УровеньЭмоциональности КАК УровеньЭмоциональности,
-	О.Тема КАК Тема
+	О.Тема КАК Тема,
+	О.ТребуетсяУточнение КАК ТребуетсяУточнение
 ИЗ
 	Документ.ИОО_Обращение КАК О
 ГДЕ
@@ -3059,7 +3229,9 @@
 	ИЛИ (&amp;ФильтрТип = 6
 		И О.Статус В (&amp;АктивныеСтатусы)
 		И (О.Приоритет >= &amp;ВысокийПриоритет
-			ИЛИ О.СрокОбработки &lt;= &amp;ТекущаяДата)))
+			ИЛИ О.СрокОбработки &lt;= &amp;ТекущаяДата))
+	ИЛИ (&amp;ФильтрТип = 7
+		И О.ТребуетсяУточнение))
 	И (&amp;ПустойПоиск
 		ИЛИ О.Номер ПОДОБНО &amp;Поиск
 		ИЛИ О.НомерБыстрогоПоиска ПОДОБНО &amp;Поиск
@@ -3581,6 +3753,26 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>КарточкаПризнакНеоднозначности</name>
+    <title>
+      <key>ru</key>
+      <value>Признак неоднозначности</value>
+    </title>
+    <id>197</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>КлассифицироватьОбращение</name>
     <title>
@@ -3820,6 +4012,54 @@
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
         <name>СоздатьБыстроеОбращение</name>
+      </handler>
+    </action>
+  </formCommands>
+  <formCommands>
+    <name>ОтклонитьКакНецелевое</name>
+    <title>
+      <key>ru</key>
+      <value>Отклонить как нецелевое</value>
+    </title>
+    <id>191</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ОтклонитьКакНецелевое</name>
+      </handler>
+    </action>
+  </formCommands>
+  <formCommands>
+    <name>Переклассифицировать</name>
+    <title>
+      <key>ru</key>
+      <value>Переклассифицировать</value>
+    </title>
+    <id>192</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>Переклассифицировать</name>
+      </handler>
+    </action>
+  </formCommands>
+  <formCommands>
+    <name>ТребуетУточненияОбращения</name>
+    <title>
+      <key>ru</key>
+      <value>Требует уточнения</value>
+    </title>
+    <id>193</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ТребуетУточненияОбращения</name>
       </handler>
     </action>
   </formCommands>

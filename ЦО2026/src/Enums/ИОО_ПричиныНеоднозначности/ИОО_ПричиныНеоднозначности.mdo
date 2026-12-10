@@ -54,4 +54,39 @@
       <value>Повторный разбор дал другой ответ</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="764666f7-1f3f-4c8d-86a4-1ad657563817">
+    <name>Шутка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шутка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b1103f88-49b8-418d-9083-b1afb55bbb03">
+    <name>Спам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спам</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="08178fe7-2d49-4828-9d34-787acbf22b0d">
+    <name>НеПоТеме</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не по теме</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c065cb9f-1d3a-4ed1-ba31-7430d30aef71">
+    <name>Тестовое</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тестовое</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3f45ebf0-7677-41bf-bb6c-fbe51d0e96c0">
+    <name>Ошибочное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибочное</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

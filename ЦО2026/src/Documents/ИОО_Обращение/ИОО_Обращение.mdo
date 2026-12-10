@@ -630,6 +630,36 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="450cd506-e3bf-4e75-ba05-be6c2f201a9c">
+    <name>ПричинаНеоднозначности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Причина неоднозначности</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ИОО_ПричиныНеоднозначности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="96927593-79c5-4352-b060-d044df0d3a84">
+    <name>НецелевоеОбращение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нецелевое обращение</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="ea20c116-df62-4c74-b8b2-33306a4cef61">
     <name>ФормаДокумента</name>
     <synonym>

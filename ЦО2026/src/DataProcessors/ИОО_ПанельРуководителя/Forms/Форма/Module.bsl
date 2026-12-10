@@ -166,7 +166,7 @@
 		+ "<a class='btn' href='action:refresh'>Обновить</a>"
 		+ "<a class='btn' href='action:report'>Отчёт</a></div>");
 
-	Строки.Добавить(HTMLКарточки(Сейчас));
+	Строки.Добавить(HTMLКарточки(Сейчас, Период));
 	Строки.Добавить(HTMLОчереди(Сейчас.Очереди));
 	Строки.Добавить(HTMLТочность(Период));
 	Строки.Добавить(HTMLКатегории(Период.Категории, Период.Пришло));
@@ -223,7 +223,7 @@
 	|.hdr .periods .btn{margin-left:0}
 	|.hdr .btn.active{background:#fff;border-color:#fff;color:#1b3b6f;font-weight:600}
 	|.hdr .btn:hover{background:rgba(255,255,255,.3)}
-	|.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:14px}
+	|.cards{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:14px}
 	|.card{background:#fff;border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit;border-left:4px solid #2f6fb8;box-shadow:0 2px 8px rgba(20,40,80,.08);transition:transform .12s,box-shadow .12s}
 	|.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,40,80,.16)}
 	|.card .k{font-size:11px;color:#5b6b80;text-transform:uppercase;letter-spacing:.04em}
@@ -254,7 +254,7 @@
 КонецФункции
 
 &НаСервере
-Функция HTMLКарточки(Сейчас)
+Функция HTMLКарточки(Сейчас, Период)
 
 	ОчередьМаксимум = 0;
 	Если Сейчас.СамыйЗагруженный <> Неопределено Тогда
@@ -269,6 +269,7 @@
 	Строки.Добавить(HTMLКарточка("Ошибка ИИ", Сейчас.ПроблемыИИ, "violet", "ПроблемыИИ"));
 	Строки.Добавить(HTMLКарточка("Эскалации", Сейчас.Эскалации, "orange", "Эскалации"));
 	Строки.Добавить(HTMLКарточка("Очередь лидера", ОчередьМаксимум, "green", "ОчередьИнженера"));
+	Строки.Добавить(HTMLКарточка("Отклонено (нецелевые)", Период.Отклонено, "blue", "Нецелевые"));
 	Строки.Добавить("</div>");
 
 	Возврат СтрСоединить(Строки, "");
